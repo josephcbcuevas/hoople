@@ -1,25 +1,32 @@
+import { useState, useEffect } from "react";
 import Tile from "./Tile";
 import Teams from "../assets/teams";
+import players from "../players";
 
 export default function Guess(props) {
-  const player = {
-    name: "Tyler Herro",
-    team: "MIL",
-    position: "SG",
-    num: 11,
-    age: 26,
-    years: 8,
-  };
-
   function isSameConference() {
     return (
       (Teams.eastern.includes(props.player.team) &&
-        Teams.eastern.includes(player.team) &&
-        player.team !== props.player.team) ||
+        Teams.eastern.includes(players[props.answer].team) &&
+        players[props.answer].team !== props.player.team) ||
       (Teams.western.includes(props.player.team) &&
-        Teams.western.includes(player.team) &&
-        player.team !== props.player.team)
+        Teams.western.includes(players[props.answer].team) &&
+        players[props.answer].team !== props.player.team)
     );
+  }
+
+  function isPosition() {
+    if (players[props.answer].position.includes("G")) {
+      return (
+        props.player.position.includes("G") &&
+        props.player.position != players[props.answer].position
+      );
+    } else if (players[props.answer].position.includes("F")) {
+      return (
+        props.player.position.includes("F") &&
+        props.player.position != players[props.answer].position
+      );
+    }
   }
 
   function isWithinRange(guess, answer, range) {
@@ -30,50 +37,50 @@ export default function Guess(props) {
     <section className="guess">
       <h2 style={{ width: "250px" }}>{props.player.name}</h2>
       <Tile
-        player={player}
+        player={players[props.answer]}
         guess={props.player}
         value={props.player.team}
-        isCorrect={props.player.team == player.team}
+        isCorrect={props.player.team == players[props.answer].team}
         isPartial={isSameConference()}
       />
       <Tile
-        player={player}
+        player={players[props.answer]}
         guess={props.player}
         value={props.player.position}
-        isCorrect={props.player.position == player.position}
-        isPartial={
-          props.player.position.includes("G") &&
-          props.player.position != player.position
-        }
+        isCorrect={props.player.position == players[props.answer].position}
+        isPartial={isPosition()}
       />
       <Tile
-        player={player}
+        player={players[props.answer]}
         guess={props.player}
-        value={props.player.num}
-        isCorrect={props.player.num == player.num}
+        value={props.player.jersey}
+        isCorrect={props.player.jersey == players[props.answer].jersey}
         isPartial={
-          isWithinRange(props.player.num, player.num, 10) &&
-          props.player.num != player.num
+          isWithinRange(props.player.jersey, players[props.answer].jersey, 10) &&
+          props.player.jersey != props.answer.jersey
         }
       />
       <Tile
-        player={player}
+        player={players[props.answer]}
         guess={props.player}
         value={props.player.age}
-        isCorrect={props.player.age == player.age}
+        isCorrect={props.player.age == players[props.answer].age}
         isPartial={
-          isWithinRange(props.player.age, player.age, 3) &&
-          props.player.age != player.age
+          isWithinRange(props.player.age, players[props.answer].age, 3) &&
+          props.player.age != players[props.answer].age
         }
       />
       <Tile
-        player={player}
+        player={players[props.answer]}
         guess={props.player}
-        value={props.player.years}
-        isCorrect={props.player.years == player.years}
+        value={props.player.experience}
+        isCorrect={props.player.experience == players[props.answer].experience}
         isPartial={
-          isWithinRange(props.player.years, player.years, 3) &&
-          props.player.years != player.years
+          isWithinRange(
+            props.player.experience,
+            players[props.answer].experience,
+            3,
+          ) && props.player.experience != players[props.answer].experience
         }
       />
     </section>

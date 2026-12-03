@@ -1,0 +1,3546 @@
+[
+  {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "position": "G",
+    "age": 27,
+    "jersey": "2",
+    "experience": 6
+  },
+  {
+    "name": "Asa Newell",
+    "team": "ATL",
+    "position": "F",
+    "age": 20,
+    "jersey": "14",
+    "experience": 2
+  },
+  {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "position": "G",
+    "age": 35,
+    "jersey": "3",
+    "experience": 14
+  },
+  {
+    "name": "Corey Kispert",
+    "team": "ATL",
+    "position": "F",
+    "age": 27,
+    "jersey": "24",
+    "experience": 6
+  },
+  {
+    "name": "Dorian Finney-Smith",
+    "team": "ATL",
+    "position": "F",
+    "age": 33,
+    "jersey": "8",
+    "experience": 11
+  },
+  {
+    "name": "Dyson Daniels",
+    "team": "ATL",
+    "position": "G",
+    "age": 23,
+    "jersey": "5",
+    "experience": 5
+  },
+  {
+    "name": "Henri Veesaar",
+    "team": "ATL",
+    "position": "C",
+    "age": 22,
+    "jersey": "13",
+    "experience": 0
+  },
+  {
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "position": "F",
+    "age": 24,
+    "jersey": "1",
+    "experience": 6
+  },
+  {
+    "name": "Jock Landale",
+    "team": "ATL",
+    "position": "C",
+    "age": 30,
+    "jersey": "31",
+    "experience": 6
+  },
+  {
+    "name": "Keshon Gilbert",
+    "team": "ATL",
+    "position": "G",
+    "age": 23,
+    "jersey": "51",
+    "experience": 2
+  },
+  {
+    "name": "Kingston Flemings",
+    "team": "ATL",
+    "position": "G",
+    "age": 19,
+    "jersey": "4",
+    "experience": 0
+  },
+  {
+    "name": "Kobe Johnson",
+    "team": "ATL",
+    "position": "G",
+    "age": 23,
+    "jersey": "12",
+    "experience": 0
+  },
+  {
+    "name": "Luguentz Dort",
+    "team": "ATL",
+    "position": "G",
+    "age": 27,
+    "jersey": "0",
+    "experience": 8
+  },
+  {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "position": "F",
+    "age": 23,
+    "jersey": "18",
+    "experience": 4
+  },
+  {
+    "name": "Nickeil Alexander-Walker",
+    "team": "ATL",
+    "position": "G",
+    "age": 28,
+    "jersey": "7",
+    "experience": 8
+  },
+  {
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "position": "F",
+    "age": 25,
+    "jersey": "17",
+    "experience": 7
+  },
+  {
+    "name": "Zuby Ejiofor",
+    "team": "ATL",
+    "position": "F",
+    "age": 22,
+    "jersey": "20",
+    "experience": 0
+  },
+  {
+    "name": "Ben Saraf",
+    "team": "BKN",
+    "position": "G",
+    "age": 20,
+    "jersey": "77",
+    "experience": 2
+  },
+  {
+    "name": "Danny Wolf",
+    "team": "BKN",
+    "position": "F",
+    "age": 22,
+    "jersey": "2",
+    "experience": 2
+  },
+  {
+    "name": "Day'Ron Sharpe",
+    "team": "BKN",
+    "position": "C",
+    "age": 25,
+    "jersey": "20",
+    "experience": 6
+  },
+  {
+    "name": "Drake Powell",
+    "team": "BKN",
+    "position": "G",
+    "age": 21,
+    "jersey": "4",
+    "experience": 2
+  },
+  {
+    "name": "Egor Demin",
+    "team": "BKN",
+    "position": "G",
+    "age": 20,
+    "jersey": "8",
+    "experience": 2
+  },
+  {
+    "name": "Josh Minott",
+    "team": "BKN",
+    "position": "F",
+    "age": 23,
+    "jersey": "00",
+    "experience": 5
+  },
+  {
+    "name": "Joshua Jefferson",
+    "team": "BKN",
+    "position": "F",
+    "age": 23,
+    "jersey": "9",
+    "experience": 0
+  },
+  {
+    "name": "Julius Randle",
+    "team": "BKN",
+    "position": "F",
+    "age": 31,
+    "jersey": "30",
+    "experience": 13
+  },
+  {
+    "name": "Keon Ellis",
+    "team": "BKN",
+    "position": "G",
+    "age": 26,
+    "jersey": "1",
+    "experience": 5
+  },
+  {
+    "name": "Michael Porter Jr.",
+    "team": "BKN",
+    "position": "F",
+    "age": 28,
+    "jersey": "17",
+    "experience": 8
+  },
+  {
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "position": "G",
+    "age": 20,
+    "jersey": "0",
+    "experience": 0
+  },
+  {
+    "name": "Moritz Wagner",
+    "team": "BKN",
+    "position": "C",
+    "age": 29,
+    "jersey": "13",
+    "experience": 9
+  },
+  {
+    "name": "Noah Clowney",
+    "team": "BKN",
+    "position": "F",
+    "age": 22,
+    "jersey": "21",
+    "experience": 4
+  },
+  {
+    "name": "Nolan Traore",
+    "team": "BKN",
+    "position": "G",
+    "age": 20,
+    "jersey": "10",
+    "experience": 2
+  },
+  {
+    "name": "Terance Mann",
+    "team": "BKN",
+    "position": "G",
+    "age": 30,
+    "jersey": "14",
+    "experience": 8
+  },
+  {
+    "name": "Baylor Scheierman",
+    "team": "BOS",
+    "position": "G",
+    "age": 26,
+    "jersey": "55",
+    "experience": 3
+  },
+  {
+    "name": "Chris Cenac Jr.",
+    "team": "BOS",
+    "position": "F",
+    "age": 19,
+    "jersey": "12",
+    "experience": 0
+  },
+  {
+    "name": "Derrick White",
+    "team": "BOS",
+    "position": "G",
+    "age": 32,
+    "jersey": "9",
+    "experience": 10
+  },
+  {
+    "name": "Hugo Gonzalez",
+    "team": "BOS",
+    "position": "G",
+    "age": 20,
+    "jersey": "28",
+    "experience": 2
+  },
+  {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "position": "F",
+    "age": 28,
+    "jersey": "0",
+    "experience": 10
+  },
+  {
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "position": "G",
+    "age": 22,
+    "jersey": "27",
+    "experience": 4
+  },
+  {
+    "name": "Luka Garza",
+    "team": "BOS",
+    "position": "C",
+    "age": 27,
+    "jersey": "52",
+    "experience": 6
+  },
+  {
+    "name": "Mike Conley",
+    "team": "BOS",
+    "position": "G",
+    "age": 39,
+    "jersey": "45",
+    "experience": 20
+  },
+  {
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "position": "C",
+    "age": 28,
+    "jersey": "4",
+    "experience": 9
+  },
+  {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "position": "C",
+    "age": 27,
+    "jersey": "88",
+    "experience": 6
+  },
+  {
+    "name": "Paul George",
+    "team": "BOS",
+    "position": "F",
+    "age": 36,
+    "jersey": "13",
+    "experience": 17
+  },
+  {
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "position": "G",
+    "age": 28,
+    "jersey": "11",
+    "experience": 7
+  },
+  {
+    "name": "Ron Harper Jr.",
+    "team": "BOS",
+    "position": "G",
+    "age": 26,
+    "jersey": "8",
+    "experience": 5
+  },
+  {
+    "name": "Sam Hauser",
+    "team": "BOS",
+    "position": "F",
+    "age": 28,
+    "jersey": "30",
+    "experience": 6
+  },
+  {
+    "name": "Brandon Miller",
+    "team": "CHA",
+    "position": "F",
+    "age": 23,
+    "jersey": "24",
+    "experience": 4
+  },
+  {
+    "name": "Christian Anderson",
+    "team": "CHA",
+    "position": "G",
+    "age": 20,
+    "jersey": "5",
+    "experience": 0
+  },
+  {
+    "name": "Coby White",
+    "team": "CHA",
+    "position": "G",
+    "age": 26,
+    "jersey": "3",
+    "experience": 8
+  },
+  {
+    "name": "Dennis Schroder",
+    "team": "CHA",
+    "position": "G",
+    "age": 33,
+    "jersey": "17",
+    "experience": 14
+  },
+  {
+    "name": "Grant Williams",
+    "team": "CHA",
+    "position": "F",
+    "age": 27,
+    "jersey": "2",
+    "experience": 8
+  },
+  {
+    "name": "Grayson Allen",
+    "team": "CHA",
+    "position": "G",
+    "age": 31,
+    "jersey": "8",
+    "experience": 9
+  },
+  {
+    "name": "Hannes Steinbach",
+    "team": "CHA",
+    "position": "F",
+    "age": 20,
+    "jersey": "22",
+    "experience": 0
+  },
+  {
+    "name": "Kon Knueppel",
+    "team": "CHA",
+    "position": "G",
+    "age": 21,
+    "jersey": "7",
+    "experience": 2
+  },
+  {
+    "name": "Liam McNeeley",
+    "team": "CHA",
+    "position": "G",
+    "age": 21,
+    "jersey": "33",
+    "experience": 2
+  },
+  {
+    "name": "Moussa Diabate",
+    "team": "CHA",
+    "position": "F",
+    "age": 24,
+    "jersey": "14",
+    "experience": 5
+  },
+  {
+    "name": "Naz Reid",
+    "team": "CHA",
+    "position": "C",
+    "age": 27,
+    "jersey": "0",
+    "experience": 8
+  },
+  {
+    "name": "Royce O'Neale",
+    "team": "CHA",
+    "position": "F",
+    "age": 33,
+    "jersey": "00",
+    "experience": 10
+  },
+  {
+    "name": "Ryan Kalkbrenner",
+    "team": "CHA",
+    "position": "C",
+    "age": 24,
+    "jersey": "11",
+    "experience": 2
+  },
+  {
+    "name": "Sion James",
+    "team": "CHA",
+    "position": "G",
+    "age": 23,
+    "jersey": "4",
+    "experience": 2
+  },
+  {
+    "name": "Tidjane Salaun",
+    "team": "CHA",
+    "position": "F",
+    "age": 21,
+    "jersey": "31",
+    "experience": 3
+  },
+  {
+    "name": "Buddy Hield",
+    "team": "CHI",
+    "position": "G",
+    "age": 33,
+    "jersey": "7",
+    "experience": 11
+  },
+  {
+    "name": "Caleb Wilson",
+    "team": "CHI",
+    "position": "F",
+    "age": 20,
+    "jersey": "8",
+    "experience": 0
+  },
+  {
+    "name": "Dailyn Swain",
+    "team": "CHI",
+    "position": "G",
+    "age": 21,
+    "jersey": "5",
+    "experience": 0
+  },
+  {
+    "name": "Isaac Okoro",
+    "team": "CHI",
+    "position": "F",
+    "age": 25,
+    "jersey": "35",
+    "experience": 7
+  },
+  {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "position": "F",
+    "age": 26,
+    "jersey": "25",
+    "experience": 7
+  },
+  {
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "position": "G",
+    "age": 24,
+    "jersey": "3",
+    "experience": 6
+  },
+  {
+    "name": "Leonard Miller",
+    "team": "CHI",
+    "position": "F",
+    "age": 23,
+    "jersey": "11",
+    "experience": 4
+  },
+  {
+    "name": "Matas Buzelis",
+    "team": "CHI",
+    "position": "F",
+    "age": 22,
+    "jersey": "14",
+    "experience": 3
+  },
+  {
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "position": "C",
+    "age": 27,
+    "jersey": "9",
+    "experience": 8
+  },
+  {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "position": "F",
+    "age": 19,
+    "jersey": "2",
+    "experience": 2
+  },
+  {
+    "name": "Norman Powell",
+    "team": "CHI",
+    "position": "G",
+    "age": 33,
+    "jersey": "24",
+    "experience": 12
+  },
+  {
+    "name": "Orlando Robinson",
+    "team": "CHI",
+    "position": "C",
+    "age": 26,
+    "jersey": "00",
+    "experience": 3
+  },
+  {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "position": "F",
+    "age": 25,
+    "jersey": "44",
+    "experience": 7
+  },
+  {
+    "name": "Tre Jones",
+    "team": "CHI",
+    "position": "G",
+    "age": 26,
+    "jersey": "30",
+    "experience": 7
+  },
+  {
+    "name": "Zach Collins",
+    "team": "CHI",
+    "position": "F",
+    "age": 29,
+    "jersey": "12",
+    "experience": 10
+  },
+  {
+    "name": "Craig Porter Jr.",
+    "team": "CLE",
+    "position": "G",
+    "age": 26,
+    "jersey": "9",
+    "experience": 3
+  },
+  {
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "position": "G",
+    "age": 30,
+    "jersey": "45",
+    "experience": 9
+  },
+  {
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "position": "C",
+    "age": 25,
+    "jersey": "4",
+    "experience": 5
+  },
+  {
+    "name": "James Harden",
+    "team": "CLE",
+    "position": "G",
+    "age": 37,
+    "jersey": "1",
+    "experience": 17
+  },
+  {
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "position": "C",
+    "age": 28,
+    "jersey": "31",
+    "experience": 9
+  },
+  {
+    "name": "Jaylon Tyson",
+    "team": "CLE",
+    "position": "G",
+    "age": 23,
+    "jersey": "20",
+    "experience": 2
+  },
+  {
+    "name": "Khalifa Diop",
+    "team": "CLE",
+    "position": "C",
+    "age": 24,
+    "jersey": "18",
+    "experience": 0
+  },
+  {
+    "name": "Mario Hezonja",
+    "team": "CLE",
+    "position": "F",
+    "age": 31,
+    "jersey": "33",
+    "experience": 6
+  },
+  {
+    "name": "Meleek Thomas",
+    "team": "CLE",
+    "position": "G",
+    "age": 20,
+    "jersey": "15",
+    "experience": 0
+  },
+  {
+    "name": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "position": "F",
+    "age": 25,
+    "jersey": "35",
+    "experience": 2
+  },
+  {
+    "name": "Olivier Sarr",
+    "team": "CLE",
+    "position": "F",
+    "age": 27,
+    "jersey": "33",
+    "experience": 4
+  },
+  {
+    "name": "Peyton Watson",
+    "team": "CLE",
+    "position": "G",
+    "age": 24,
+    "jersey": "8",
+    "experience": 5
+  },
+  {
+    "name": "Sam Merrill",
+    "team": "CLE",
+    "position": "G",
+    "age": 30,
+    "jersey": "5",
+    "experience": 6
+  },
+  {
+    "name": "Thomas Bryant",
+    "team": "CLE",
+    "position": "C",
+    "age": 29,
+    "jersey": "3",
+    "experience": 9
+  },
+  {
+    "name": "Tristan Enaruna",
+    "team": "CLE",
+    "position": "F",
+    "age": 25,
+    "jersey": "21",
+    "experience": 1
+  },
+  {
+    "name": "Tyrese Proctor",
+    "team": "CLE",
+    "position": "G",
+    "age": 22,
+    "jersey": "24",
+    "experience": 1
+  },
+  {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "position": "F",
+    "age": 31,
+    "jersey": "16",
+    "experience": 8
+  },
+  {
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "position": "F",
+    "age": 19,
+    "jersey": "32",
+    "experience": 2
+  },
+  {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "position": "F",
+    "age": 28,
+    "jersey": "21",
+    "experience": 8
+  },
+  {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "position": "C",
+    "age": 22,
+    "jersey": "2",
+    "experience": 4
+  },
+  {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "position": "G",
+    "age": 34,
+    "jersey": "11",
+    "experience": 15
+  },
+  {
+    "name": "Marcus Sasser",
+    "team": "DAL",
+    "position": "G",
+    "age": 26,
+    "jersey": "8",
+    "experience": 4
+  },
+  {
+    "name": "Max Christie",
+    "team": "DAL",
+    "position": "G",
+    "age": 23,
+    "jersey": "0",
+    "experience": 5
+  },
+  {
+    "name": "Morez Johnson Jr.",
+    "team": "DAL",
+    "position": "F",
+    "age": 20,
+    "jersey": "14",
+    "experience": 0
+  },
+  {
+    "name": "Moussa Cisse",
+    "team": "DAL",
+    "position": "C",
+    "age": 24,
+    "jersey": "30",
+    "experience": 2
+  },
+  {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "position": "F",
+    "age": 28,
+    "jersey": "3",
+    "experience": 7
+  },
+  {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "position": "F",
+    "age": 28,
+    "jersey": "25",
+    "experience": 8
+  },
+  {
+    "name": "Santi Aldama",
+    "team": "DAL",
+    "position": "F",
+    "age": 25,
+    "jersey": "34",
+    "experience": 6
+  },
+  {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "position": "F",
+    "age": 20,
+    "jersey": "55",
+    "experience": 0
+  },
+  {
+    "name": "Tarik Biberovic",
+    "team": "DAL",
+    "position": "F",
+    "age": 25,
+    "jersey": "13",
+    "experience": 0
+  },
+  {
+    "name": "Zaccharie Risacher",
+    "team": "DAL",
+    "position": "F",
+    "age": 21,
+    "jersey": "10",
+    "experience": 3
+  },
+  {
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "position": "F",
+    "age": 31,
+    "jersey": "32",
+    "experience": 13
+  },
+  {
+    "name": "Alpha Diallo",
+    "team": "DEN",
+    "position": "F",
+    "age": 29,
+    "jersey": "11",
+    "experience": 0
+  },
+  {
+    "name": "Cameron Johnson",
+    "team": "DEN",
+    "position": "F",
+    "age": 30,
+    "jersey": "23",
+    "experience": 8
+  },
+  {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "position": "G",
+    "age": 25,
+    "jersey": "0",
+    "experience": 5
+  },
+  {
+    "name": "DaRon Holmes II",
+    "team": "DEN",
+    "position": "F",
+    "age": 24,
+    "jersey": "14",
+    "experience": 2
+  },
+  {
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "position": "G",
+    "age": 37,
+    "jersey": "10",
+    "experience": 18
+  },
+  {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "position": "G",
+    "age": 29,
+    "jersey": "27",
+    "experience": 10
+  },
+  {
+    "name": "Julian Strawther",
+    "team": "DEN",
+    "position": "G",
+    "age": 24,
+    "jersey": "1",
+    "experience": 4
+  },
+  {
+    "name": "Marvin Bagley III",
+    "team": "DEN",
+    "position": "F",
+    "age": 27,
+    "jersey": "3",
+    "experience": 9
+  },
+  {
+    "name": "Nikola Jokic",
+    "team": "DEN",
+    "position": "C",
+    "age": 31,
+    "jersey": "15",
+    "experience": 12
+  },
+  {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "position": "F",
+    "age": 25,
+    "jersey": "21",
+    "experience": 3
+  },
+  {
+    "name": "Trevon Brazile",
+    "team": "DEN",
+    "position": "F",
+    "age": 23,
+    "jersey": "7",
+    "experience": 0
+  },
+  {
+    "name": "Tyus Jones",
+    "team": "DEN",
+    "position": "G",
+    "age": 30,
+    "jersey": "5",
+    "experience": 12
+  },
+  {
+    "name": "Zeke Nnaji",
+    "team": "DEN",
+    "position": "F",
+    "age": 25,
+    "jersey": "22",
+    "experience": 7
+  },
+  {
+    "name": "Ausar Thompson",
+    "team": "DET",
+    "position": "G",
+    "age": 23,
+    "jersey": "9",
+    "experience": 4
+  },
+  {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "position": "G",
+    "age": 25,
+    "jersey": "2",
+    "experience": 6
+  },
+  {
+    "name": "Chaz Lanier",
+    "team": "DET",
+    "position": "G",
+    "age": 24,
+    "jersey": "8",
+    "experience": 2
+  },
+  {
+    "name": "Daniss Jenkins",
+    "team": "DET",
+    "position": "G",
+    "age": 25,
+    "jersey": "24",
+    "experience": 3
+  },
+  {
+    "name": "Duncan Robinson",
+    "team": "DET",
+    "position": "F",
+    "age": 32,
+    "jersey": "55",
+    "experience": 9
+  },
+  {
+    "name": "Ebuka Okorie",
+    "team": "DET",
+    "position": "G",
+    "age": 19,
+    "jersey": "23",
+    "experience": 0
+  },
+  {
+    "name": "Isaiah Joe",
+    "team": "DET",
+    "position": "G",
+    "age": 27,
+    "jersey": "17",
+    "experience": 7
+  },
+  {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "position": "C",
+    "age": 23,
+    "jersey": "0",
+    "experience": 5
+  },
+  {
+    "name": "Javonte Green",
+    "team": "DET",
+    "position": "G",
+    "age": 33,
+    "jersey": "31",
+    "experience": 8
+  },
+  {
+    "name": "John Collins",
+    "team": "DET",
+    "position": "F",
+    "age": 29,
+    "jersey": "20",
+    "experience": 10
+  },
+  {
+    "name": "Kevin Huerter",
+    "team": "DET",
+    "position": "G",
+    "age": 28,
+    "jersey": "27",
+    "experience": 9
+  },
+  {
+    "name": "Paul Reed",
+    "team": "DET",
+    "position": "F",
+    "age": 27,
+    "jersey": "7",
+    "experience": 7
+  },
+  {
+    "name": "Ronald Holland II",
+    "team": "DET",
+    "position": "F",
+    "age": 21,
+    "jersey": "5",
+    "experience": 3
+  },
+  {
+    "name": "Taurean Prince",
+    "team": "DET",
+    "position": "F",
+    "age": 32,
+    "jersey": "12",
+    "experience": 11
+  },
+  {
+    "name": "Tolu Smith",
+    "team": "DET",
+    "position": "F",
+    "age": 26,
+    "jersey": "35",
+    "experience": 3
+  },
+  {
+    "name": "Al Horford",
+    "team": "GS",
+    "position": "C",
+    "age": 40,
+    "jersey": "20",
+    "experience": 20
+  },
+  {
+    "name": "Brandin Podziemski",
+    "team": "GS",
+    "position": "G",
+    "age": 23,
+    "jersey": "2",
+    "experience": 4
+  },
+  {
+    "name": "Brandon Williams",
+    "team": "GS",
+    "position": "G",
+    "age": 27,
+    "jersey": "12",
+    "experience": 5
+  },
+  {
+    "name": "Charles Bassey",
+    "team": "GS",
+    "position": "C",
+    "age": 26,
+    "jersey": "28",
+    "experience": 6
+  },
+  {
+    "name": "De'Anthony Melton",
+    "team": "GS",
+    "position": "G",
+    "age": 28,
+    "jersey": "8",
+    "experience": 9
+  },
+  {
+    "name": "Draymond Green",
+    "team": "GS",
+    "position": "F",
+    "age": 36,
+    "jersey": "23",
+    "experience": 15
+  },
+  {
+    "name": "Gary Payton II",
+    "team": "GS",
+    "position": "G",
+    "age": 33,
+    "jersey": "0",
+    "experience": 11
+  },
+  {
+    "name": "Georges Niang",
+    "team": "GS",
+    "position": "F",
+    "age": 33,
+    "jersey": "32",
+    "experience": 11
+  },
+  {
+    "name": "Gui Santos",
+    "team": "GS",
+    "position": "F",
+    "age": 24,
+    "jersey": "15",
+    "experience": 4
+  },
+  {
+    "name": "Jimmy Butler III",
+    "team": "GS",
+    "position": "F",
+    "age": 37,
+    "jersey": "10",
+    "experience": 16
+  },
+  {
+    "name": "Kristaps Porzingis",
+    "team": "GS",
+    "position": "C",
+    "age": 31,
+    "jersey": "7",
+    "experience": 12
+  },
+  {
+    "name": "Moses Moody",
+    "team": "GS",
+    "position": "G",
+    "age": 24,
+    "jersey": "4",
+    "experience": 6
+  },
+  {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "position": "G",
+    "age": 38,
+    "jersey": "30",
+    "experience": 18
+  },
+  {
+    "name": "Will Richard",
+    "team": "GS",
+    "position": "G",
+    "age": 23,
+    "jersey": "3",
+    "experience": 2
+  },
+  {
+    "name": "Yaxel Lendeborg",
+    "team": "GS",
+    "position": "F",
+    "age": 24,
+    "jersey": "1",
+    "experience": 0
+  },
+  {
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "position": "C",
+    "age": 24,
+    "jersey": "28",
+    "experience": 6
+  },
+  {
+    "name": "Amen Thompson",
+    "team": "HOU",
+    "position": "G",
+    "age": 23,
+    "jersey": "1",
+    "experience": 4
+  },
+  {
+    "name": "Bogdan Bogdanovic",
+    "team": "HOU",
+    "position": "G",
+    "age": 34,
+    "jersey": "31",
+    "experience": 10
+  },
+  {
+    "name": "Bruce Thornton",
+    "team": "HOU",
+    "position": "G",
+    "age": 23,
+    "jersey": "2",
+    "experience": 0
+  },
+  {
+    "name": "Clint Capela",
+    "team": "HOU",
+    "position": "C",
+    "age": 32,
+    "jersey": "30",
+    "experience": 13
+  },
+  {
+    "name": "Fred VanVleet",
+    "team": "HOU",
+    "position": "G",
+    "age": 32,
+    "jersey": "5",
+    "experience": 11
+  },
+  {
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "position": "F",
+    "age": 25,
+    "jersey": "27",
+    "experience": 3
+  },
+  {
+    "name": "Jabari Smith Jr.",
+    "team": "HOU",
+    "position": "F",
+    "age": 23,
+    "jersey": "10",
+    "experience": 5
+  },
+  {
+    "name": "Jae'Sean Tate",
+    "team": "HOU",
+    "position": "F",
+    "age": 31,
+    "jersey": "8",
+    "experience": 7
+  },
+  {
+    "name": "Kevin Durant",
+    "team": "HOU",
+    "position": "F",
+    "age": 38,
+    "jersey": "7",
+    "experience": 20
+  },
+  {
+    "name": "Marcus Smart",
+    "team": "HOU",
+    "position": "G",
+    "age": 32,
+    "jersey": "36",
+    "experience": 13
+  },
+  {
+    "name": "Reed Sheppard",
+    "team": "HOU",
+    "position": "G",
+    "age": 22,
+    "jersey": "15",
+    "experience": 3
+  },
+  {
+    "name": "Steven Adams",
+    "team": "HOU",
+    "position": "C",
+    "age": 33,
+    "jersey": "12",
+    "experience": 14
+  },
+  {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "position": "F",
+    "age": 25,
+    "jersey": "17",
+    "experience": 5
+  },
+  {
+    "name": "Aaron Nesmith",
+    "team": "IND",
+    "position": "G",
+    "age": 27,
+    "jersey": "23",
+    "experience": 7
+  },
+  {
+    "name": "Andrew Nembhard",
+    "team": "IND",
+    "position": "G",
+    "age": 26,
+    "jersey": "2",
+    "experience": 5
+  },
+  {
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "position": "G",
+    "age": 25,
+    "jersey": "26",
+    "experience": 4
+  },
+  {
+    "name": "Ivica Zubac",
+    "team": "IND",
+    "position": "C",
+    "age": 29,
+    "jersey": "40",
+    "experience": 11
+  },
+  {
+    "name": "Jarace Walker",
+    "team": "IND",
+    "position": "F",
+    "age": 23,
+    "jersey": "5",
+    "experience": 4
+  },
+  {
+    "name": "Jay Huff",
+    "team": "IND",
+    "position": "C",
+    "age": 29,
+    "jersey": "32",
+    "experience": 6
+  },
+  {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "position": "G",
+    "age": 21,
+    "jersey": "12",
+    "experience": 3
+  },
+  {
+    "name": "Kelly Oubre Jr.",
+    "team": "IND",
+    "position": "G",
+    "age": 30,
+    "jersey": "10",
+    "experience": 12
+  },
+  {
+    "name": "Larry Nance Jr.",
+    "team": "IND",
+    "position": "F",
+    "age": 33,
+    "jersey": "22",
+    "experience": 12
+  },
+  {
+    "name": "Obi Toppin",
+    "team": "IND",
+    "position": "F",
+    "age": 28,
+    "jersey": "1",
+    "experience": 7
+  },
+  {
+    "name": "Pascal Siakam",
+    "team": "IND",
+    "position": "F",
+    "age": 32,
+    "jersey": "43",
+    "experience": 11
+  },
+  {
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "position": "G",
+    "age": 28,
+    "jersey": "29",
+    "experience": 5
+  },
+  {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "position": "G",
+    "age": 34,
+    "jersey": "9",
+    "experience": 12
+  },
+  {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "position": "G",
+    "age": 26,
+    "jersey": "0",
+    "experience": 7
+  },
+  {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "position": "F",
+    "age": 22,
+    "jersey": "18",
+    "experience": 0
+  },
+  {
+    "name": "Blake Wesley",
+    "team": "LAC",
+    "position": "G",
+    "age": 23,
+    "jersey": "20",
+    "experience": 5
+  },
+  {
+    "name": "Bradley Beal",
+    "team": "LAC",
+    "position": "G",
+    "age": 33,
+    "jersey": "3",
+    "experience": 15
+  },
+  {
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "position": "F",
+    "age": 29,
+    "jersey": "7",
+    "experience": 11
+  },
+  {
+    "name": "Brook Lopez",
+    "team": "LAC",
+    "position": "C",
+    "age": 38,
+    "jersey": "11",
+    "experience": 19
+  },
+  {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "position": "G",
+    "age": 26,
+    "jersey": "10",
+    "experience": 8
+  },
+  {
+    "name": "Derrick Jones Jr.",
+    "team": "LAC",
+    "position": "F",
+    "age": 29,
+    "jersey": "5",
+    "experience": 11
+  },
+  {
+    "name": "Gradey Dick",
+    "team": "LAC",
+    "position": "G",
+    "age": 23,
+    "jersey": "9",
+    "experience": 4
+  },
+  {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "position": "F",
+    "age": 24,
+    "jersey": "23",
+    "experience": 6
+  },
+  {
+    "name": "Jordan Miller",
+    "team": "LAC",
+    "position": "G",
+    "age": 26,
+    "jersey": "22",
+    "experience": 4
+  },
+  {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "position": "G",
+    "age": 19,
+    "jersey": "1",
+    "experience": 0
+  },
+  {
+    "name": "Kobe Sanders",
+    "team": "LAC",
+    "position": "G",
+    "age": 24,
+    "jersey": "4",
+    "experience": 2
+  },
+  {
+    "name": "Kris Dunn",
+    "team": "LAC",
+    "position": "G",
+    "age": 32,
+    "jersey": "8",
+    "experience": 11
+  },
+  {
+    "name": "Max Strus",
+    "team": "LAC",
+    "position": "G",
+    "age": 30,
+    "jersey": "31",
+    "experience": 8
+  },
+  {
+    "name": "Rui Hachimura",
+    "team": "LAC",
+    "position": "F",
+    "age": 28,
+    "jersey": "28",
+    "experience": 8
+  },
+  {
+    "name": "Yanic Konan Niederhauser",
+    "team": "LAC",
+    "position": "C",
+    "age": 23,
+    "jersey": "14",
+    "experience": 2
+  },
+  {
+    "name": "AK Okereke",
+    "team": "LAL",
+    "position": "F",
+    "age": 23,
+    "jersey": "31",
+    "experience": 0
+  },
+  {
+    "name": "Adou Thiero",
+    "team": "LAL",
+    "position": "F",
+    "age": 22,
+    "jersey": "1",
+    "experience": 2
+  },
+  {
+    "name": "Austin Reaves",
+    "team": "LAL",
+    "position": "G",
+    "age": 28,
+    "jersey": "15",
+    "experience": 6
+  },
+  {
+    "name": "Bronny James",
+    "team": "LAL",
+    "position": "G",
+    "age": 22,
+    "jersey": "9",
+    "experience": 3
+  },
+  {
+    "name": "Cameron Carr",
+    "team": "LAL",
+    "position": "G",
+    "age": 21,
+    "jersey": "43",
+    "experience": 0
+  },
+  {
+    "name": "Collin Sexton",
+    "team": "LAL",
+    "position": "G",
+    "age": 27,
+    "jersey": "10",
+    "experience": 9
+  },
+  {
+    "name": "Jaden Hardy",
+    "team": "LAL",
+    "position": "G",
+    "age": 24,
+    "jersey": "7",
+    "experience": 5
+  },
+  {
+    "name": "Jake LaRavia",
+    "team": "LAL",
+    "position": "F",
+    "age": 25,
+    "jersey": "12",
+    "experience": 5
+  },
+  {
+    "name": "Jarred Vanderbilt",
+    "team": "LAL",
+    "position": "F",
+    "age": 27,
+    "jersey": "2",
+    "experience": 9
+  },
+  {
+    "name": "Kevon Looney",
+    "team": "LAL",
+    "position": "F",
+    "age": 30,
+    "jersey": "55",
+    "experience": 12
+  },
+  {
+    "name": "Luka Doncic",
+    "team": "LAL",
+    "position": "G",
+    "age": 27,
+    "jersey": "77",
+    "experience": 9
+  },
+  {
+    "name": "Matisse Thybulle",
+    "team": "LAL",
+    "position": "G",
+    "age": 29,
+    "jersey": "4",
+    "experience": 8
+  },
+  {
+    "name": "Quentin Grimes",
+    "team": "LAL",
+    "position": "G",
+    "age": 26,
+    "jersey": "5",
+    "experience": 6
+  },
+  {
+    "name": "Sandro Mamukelashvili",
+    "team": "LAL",
+    "position": "F",
+    "age": 27,
+    "jersey": "54",
+    "experience": 6
+  },
+  {
+    "name": "Walker Kessler",
+    "team": "LAL",
+    "position": "C",
+    "age": 25,
+    "jersey": "14",
+    "experience": 5
+  },
+  {
+    "name": "Ziaire Williams",
+    "team": "LAL",
+    "position": "F",
+    "age": 25,
+    "jersey": "11",
+    "experience": 6
+  },
+  {
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "position": "G",
+    "age": 26,
+    "jersey": "24",
+    "experience": 3
+  },
+  {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "position": "F",
+    "age": 19,
+    "jersey": "27",
+    "experience": 0
+  },
+  {
+    "name": "Cedric Coward",
+    "team": "MEM",
+    "position": "F",
+    "age": 23,
+    "jersey": "23",
+    "experience": 2
+  },
+  {
+    "name": "GG Jackson",
+    "team": "MEM",
+    "position": "F",
+    "age": 21,
+    "jersey": "45",
+    "experience": 4
+  },
+  {
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "position": "C",
+    "age": 25,
+    "jersey": "28",
+    "experience": 7
+  },
+  {
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "position": "F",
+    "age": 23,
+    "jersey": "0",
+    "experience": 3
+  },
+  {
+    "name": "Jerami Grant",
+    "team": "MEM",
+    "position": "F",
+    "age": 32,
+    "jersey": "3",
+    "experience": 13
+  },
+  {
+    "name": "Karim Lopez",
+    "team": "MEM",
+    "position": "F",
+    "age": 19,
+    "jersey": "35",
+    "experience": 0
+  },
+  {
+    "name": "Kris Murray",
+    "team": "MEM",
+    "position": "F",
+    "age": 26,
+    "jersey": "17",
+    "experience": 4
+  },
+  {
+    "name": "Olivier-Maxence Prosper",
+    "team": "MEM",
+    "position": "F",
+    "age": 24,
+    "jersey": "18",
+    "experience": 4
+  },
+  {
+    "name": "Quinten Post",
+    "team": "MEM",
+    "position": "C",
+    "age": 26,
+    "jersey": "41",
+    "experience": 3
+  },
+  {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "position": "G",
+    "age": 26,
+    "jersey": "1",
+    "experience": 5
+  },
+  {
+    "name": "Taylor Hendricks",
+    "team": "MEM",
+    "position": "F",
+    "age": 23,
+    "jersey": "22",
+    "experience": 4
+  },
+  {
+    "name": "Ty Jerome",
+    "team": "MEM",
+    "position": "G",
+    "age": 29,
+    "jersey": "2",
+    "experience": 8
+  },
+  {
+    "name": "Zach Edey",
+    "team": "MEM",
+    "position": "C",
+    "age": 24,
+    "jersey": "14",
+    "experience": 3
+  },
+  {
+    "name": "Andrew Wiggins",
+    "team": "MIA",
+    "position": "F",
+    "age": 31,
+    "jersey": "22",
+    "experience": 13
+  },
+  {
+    "name": "Bam Adebayo",
+    "team": "MIA",
+    "position": "C",
+    "age": 29,
+    "jersey": "13",
+    "experience": 10
+  },
+  {
+    "name": "Bobby Portis",
+    "team": "MIA",
+    "position": "F",
+    "age": 31,
+    "jersey": "95",
+    "experience": 12
+  },
+  {
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "position": "G",
+    "age": 28,
+    "jersey": "2",
+    "experience": 6
+  },
+  {
+    "name": "Dru Smith",
+    "team": "MIA",
+    "position": "G",
+    "age": 28,
+    "jersey": "12",
+    "experience": 5
+  },
+  {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "position": "F",
+    "age": 31,
+    "jersey": "7",
+    "experience": 14
+  },
+  {
+    "name": "Klay Thompson",
+    "team": "MIA",
+    "position": "G",
+    "age": 36,
+    "jersey": "11",
+    "experience": 16
+  },
+  {
+    "name": "Myron Gardner",
+    "team": "MIA",
+    "position": "F",
+    "age": 25,
+    "jersey": "15",
+    "experience": 2
+  },
+  {
+    "name": "Nick Richards",
+    "team": "MIA",
+    "position": "C",
+    "age": 28,
+    "jersey": "8",
+    "experience": 7
+  },
+  {
+    "name": "Nikola Jovic",
+    "team": "MIA",
+    "position": "F",
+    "age": 23,
+    "jersey": "5",
+    "experience": 5
+  },
+  {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "position": "G",
+    "age": 25,
+    "jersey": "9",
+    "experience": 3
+  },
+  {
+    "name": "Ryan Conwell",
+    "team": "MIA",
+    "position": "G",
+    "age": 22,
+    "jersey": "4",
+    "experience": 0
+  },
+  {
+    "name": "Simone Fontecchio",
+    "team": "MIA",
+    "position": "F",
+    "age": 30,
+    "jersey": "0",
+    "experience": 5
+  },
+  {
+    "name": "Tim Hardaway Jr.",
+    "team": "MIA",
+    "position": "G",
+    "age": 34,
+    "jersey": "10",
+    "experience": 14
+  },
+  {
+    "name": "AJ Green",
+    "team": "MIL",
+    "position": "G",
+    "age": 27,
+    "jersey": "20",
+    "experience": 5
+  },
+  {
+    "name": "Bogoljub Markovic",
+    "team": "MIL",
+    "position": "F",
+    "age": 21,
+    "jersey": "23",
+    "experience": 0
+  },
+  {
+    "name": "Brayden Burries",
+    "team": "MIL",
+    "position": "G",
+    "age": 21,
+    "jersey": "0",
+    "experience": 0
+  },
+  {
+    "name": "Caris LeVert",
+    "team": "MIL",
+    "position": "G",
+    "age": 32,
+    "jersey": "12",
+    "experience": 11
+  },
+  {
+    "name": "Gary Trent Jr.",
+    "team": "MIL",
+    "position": "G",
+    "age": 27,
+    "jersey": "5",
+    "experience": 9
+  },
+  {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "position": "F",
+    "age": 25,
+    "jersey": "24",
+    "experience": 4
+  },
+  {
+    "name": "Jericho Sims",
+    "team": "MIL",
+    "position": "C",
+    "age": 28,
+    "jersey": "00",
+    "experience": 6
+  },
+  {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "position": "G",
+    "age": 20,
+    "jersey": "25",
+    "experience": 2
+  },
+  {
+    "name": "Kel'el Ware",
+    "team": "MIL",
+    "position": "C",
+    "age": 22,
+    "jersey": "9",
+    "experience": 3
+  },
+  {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "position": "F",
+    "age": 31,
+    "jersey": "18",
+    "experience": 10
+  },
+  {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "position": "C",
+    "age": 30,
+    "jersey": "3",
+    "experience": 12
+  },
+  {
+    "name": "Nate Ament",
+    "team": "MIL",
+    "position": "F",
+    "age": 19,
+    "jersey": "15",
+    "experience": 0
+  },
+  {
+    "name": "Ousmane Dieng",
+    "team": "MIL",
+    "position": "F",
+    "age": 23,
+    "jersey": "21",
+    "experience": 5
+  },
+  {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "position": "G",
+    "age": 24,
+    "jersey": "13",
+    "experience": 5
+  },
+  {
+    "name": "Tyler Herro",
+    "team": "MIL",
+    "position": "G",
+    "age": 26,
+    "jersey": "11",
+    "experience": 8
+  },
+  {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "position": "G",
+    "age": 25,
+    "jersey": "5",
+    "experience": 7
+  },
+  {
+    "name": "Ayo Dosunmu",
+    "team": "MIN",
+    "position": "G",
+    "age": 26,
+    "jersey": "13",
+    "experience": 6
+  },
+  {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "position": "G",
+    "age": 26,
+    "jersey": "8",
+    "experience": 6
+  },
+  {
+    "name": "Cody Williams",
+    "team": "MIN",
+    "position": "F",
+    "age": 21,
+    "jersey": "9",
+    "experience": 3
+  },
+  {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "position": "G",
+    "age": 29,
+    "jersey": "0",
+    "experience": 9
+  },
+  {
+    "name": "Isaiah Evans",
+    "team": "MIN",
+    "position": "F",
+    "age": 20,
+    "jersey": "33",
+    "experience": 0
+  },
+  {
+    "name": "Jaden McDaniels",
+    "team": "MIN",
+    "position": "F",
+    "age": 26,
+    "jersey": "3",
+    "experience": 7
+  },
+  {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "position": "G",
+    "age": 25,
+    "jersey": "7",
+    "experience": 3
+  },
+  {
+    "name": "Joan Beringer",
+    "team": "MIN",
+    "position": "F",
+    "age": 20,
+    "jersey": "19",
+    "experience": 2
+  },
+  {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "position": "F",
+    "age": 24,
+    "jersey": "24",
+    "experience": 6
+  },
+  {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "position": "G",
+    "age": 25,
+    "jersey": "1",
+    "experience": 7
+  },
+  {
+    "name": "Rudy Gobert",
+    "team": "MIN",
+    "position": "C",
+    "age": 34,
+    "jersey": "27",
+    "experience": 14
+  },
+  {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "position": "G",
+    "age": 26,
+    "jersey": "4",
+    "experience": 3
+  },
+  {
+    "name": "Trey Lyles",
+    "team": "MIN",
+    "position": "F",
+    "age": 31,
+    "jersey": "41",
+    "experience": 11
+  },
+  {
+    "name": "AJ Johnson",
+    "team": "NO",
+    "position": "G",
+    "age": 21,
+    "jersey": "14",
+    "experience": 3
+  },
+  {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "position": "G",
+    "age": 24,
+    "jersey": "24",
+    "experience": 5
+  },
+  {
+    "name": "Bryce McGowens",
+    "team": "NO",
+    "position": "G",
+    "age": 24,
+    "jersey": "11",
+    "experience": 5
+  },
+  {
+    "name": "DeAndre Jordan",
+    "team": "NO",
+    "position": "C",
+    "age": 38,
+    "jersey": "6",
+    "experience": 19
+  },
+  {
+    "name": "Dejounte Murray",
+    "team": "NO",
+    "position": "G",
+    "age": 30,
+    "jersey": "5",
+    "experience": 10
+  },
+  {
+    "name": "Derik Queen",
+    "team": "NO",
+    "position": "C",
+    "age": 21,
+    "jersey": "22",
+    "experience": 2
+  },
+  {
+    "name": "Herbert Jones",
+    "team": "NO",
+    "position": "F",
+    "age": 28,
+    "jersey": "2",
+    "experience": 6
+  },
+  {
+    "name": "Jeremiah Fears",
+    "team": "NO",
+    "position": "G",
+    "age": 20,
+    "jersey": "0",
+    "experience": 2
+  },
+  {
+    "name": "Jordan Poole",
+    "team": "NO",
+    "position": "G",
+    "age": 27,
+    "jersey": "3",
+    "experience": 8
+  },
+  {
+    "name": "Karlo Matkovic",
+    "team": "NO",
+    "position": "F",
+    "age": 25,
+    "jersey": "17",
+    "experience": 3
+  },
+  {
+    "name": "Saddiq Bey",
+    "team": "NO",
+    "position": "F",
+    "age": 27,
+    "jersey": "41",
+    "experience": 6
+  },
+  {
+    "name": "Trendon Watford",
+    "team": "NO",
+    "position": "F",
+    "age": 26,
+    "jersey": "9",
+    "experience": 6
+  },
+  {
+    "name": "Trey Murphy III",
+    "team": "NO",
+    "position": "F",
+    "age": 26,
+    "jersey": "25",
+    "experience": 6
+  },
+  {
+    "name": "Yves Missi",
+    "team": "NO",
+    "position": "C",
+    "age": 22,
+    "jersey": "21",
+    "experience": 3
+  },
+  {
+    "name": "Zion Williamson",
+    "team": "NO",
+    "position": "F",
+    "age": 26,
+    "jersey": "1",
+    "experience": 7
+  },
+  {
+    "name": "Andre Drummond",
+    "team": "NY",
+    "position": "C",
+    "age": 33,
+    "jersey": "0",
+    "experience": 15
+  },
+  {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "position": "G",
+    "age": 30,
+    "jersey": "11",
+    "experience": 9
+  },
+  {
+    "name": "James Wiseman",
+    "team": "NY",
+    "position": "C",
+    "age": 25,
+    "jersey": "35",
+    "experience": 7
+  },
+  {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "position": "G",
+    "age": 34,
+    "jersey": "00",
+    "experience": 13
+  },
+  {
+    "name": "Jose Alvarado",
+    "team": "NY",
+    "position": "G",
+    "age": 28,
+    "jersey": "5",
+    "experience": 6
+  },
+  {
+    "name": "Josh Hart",
+    "team": "NY",
+    "position": "G",
+    "age": 31,
+    "jersey": "3",
+    "experience": 10
+  },
+  {
+    "name": "Karl-Anthony Towns",
+    "team": "NY",
+    "position": "C",
+    "age": 31,
+    "jersey": "32",
+    "experience": 12
+  },
+  {
+    "name": "Landry Shamet",
+    "team": "NY",
+    "position": "G",
+    "age": 29,
+    "jersey": "44",
+    "experience": 9
+  },
+  {
+    "name": "Mikal Bridges",
+    "team": "NY",
+    "position": "G",
+    "age": 30,
+    "jersey": "25",
+    "experience": 9
+  },
+  {
+    "name": "Miles McBride",
+    "team": "NY",
+    "position": "G",
+    "age": 26,
+    "jersey": "2",
+    "experience": 6
+  },
+  {
+    "name": "Mohamed Diawara",
+    "team": "NY",
+    "position": "F",
+    "age": 21,
+    "jersey": "51",
+    "experience": 2
+  },
+  {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "position": "F",
+    "age": 29,
+    "jersey": "8",
+    "experience": 10
+  },
+  {
+    "name": "Pacome Dadiet",
+    "team": "NY",
+    "position": "F",
+    "age": 21,
+    "jersey": "4",
+    "experience": 3
+  },
+  {
+    "name": "Tyler Kolek",
+    "team": "NY",
+    "position": "G",
+    "age": 25,
+    "jersey": "13",
+    "experience": 3
+  },
+  {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "position": "C",
+    "age": 21,
+    "jersey": "15",
+    "experience": 0
+  },
+  {
+    "name": "Ajay Mitchell",
+    "team": "OKC",
+    "position": "G",
+    "age": 24,
+    "jersey": "25",
+    "experience": 3
+  },
+  {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "position": "G",
+    "age": 32,
+    "jersey": "9",
+    "experience": 10
+  },
+  {
+    "name": "Bennett Stirtz",
+    "team": "OKC",
+    "position": "G",
+    "age": 23,
+    "jersey": "14",
+    "experience": 0
+  },
+  {
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "position": "G",
+    "age": 23,
+    "jersey": "22",
+    "experience": 4
+  },
+  {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "position": "C",
+    "age": 24,
+    "jersey": "7",
+    "experience": 4
+  },
+  {
+    "name": "Isaiah Hartenstein",
+    "team": "OKC",
+    "position": "C",
+    "age": 28,
+    "jersey": "55",
+    "experience": 9
+  },
+  {
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "position": "G",
+    "age": 25,
+    "jersey": "8",
+    "experience": 5
+  },
+  {
+    "name": "Jared McCain",
+    "team": "OKC",
+    "position": "G",
+    "age": 22,
+    "jersey": "3",
+    "experience": 3
+  },
+  {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "position": "F",
+    "age": 24,
+    "jersey": "6",
+    "experience": 5
+  },
+  {
+    "name": "Kenrich Williams",
+    "team": "OKC",
+    "position": "G",
+    "age": 31,
+    "jersey": "34",
+    "experience": 9
+  },
+  {
+    "name": "Nikola Topic",
+    "team": "OKC",
+    "position": "G",
+    "age": 21,
+    "jersey": "44",
+    "experience": 2
+  },
+  {
+    "name": "Nique Clifford",
+    "team": "OKC",
+    "position": "G",
+    "age": 24,
+    "jersey": "18",
+    "experience": 2
+  },
+  {
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "position": "G",
+    "age": 28,
+    "jersey": "2",
+    "experience": 9
+  },
+  {
+    "name": "Thomas Sorber",
+    "team": "OKC",
+    "position": "C",
+    "age": 20,
+    "jersey": "12",
+    "experience": 0
+  },
+  {
+    "name": "Anthony Black",
+    "team": "ORL",
+    "position": "G",
+    "age": 22,
+    "jersey": "0",
+    "experience": 4
+  },
+  {
+    "name": "Desmond Bane",
+    "team": "ORL",
+    "position": "G",
+    "age": 28,
+    "jersey": "3",
+    "experience": 7
+  },
+  {
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "position": "F",
+    "age": 25,
+    "jersey": "22",
+    "experience": 6
+  },
+  {
+    "name": "Goga Bitadze",
+    "team": "ORL",
+    "position": "C",
+    "age": 27,
+    "jersey": "35",
+    "experience": 8
+  },
+  {
+    "name": "Jalen Suggs",
+    "team": "ORL",
+    "position": "G",
+    "age": 25,
+    "jersey": "4",
+    "experience": 6
+  },
+  {
+    "name": "Jamal Cain",
+    "team": "ORL",
+    "position": "F",
+    "age": 27,
+    "jersey": "8",
+    "experience": 5
+  },
+  {
+    "name": "Jase Richardson",
+    "team": "ORL",
+    "position": "G",
+    "age": 21,
+    "jersey": "11",
+    "experience": 2
+  },
+  {
+    "name": "Jevon Carter",
+    "team": "ORL",
+    "position": "G",
+    "age": 31,
+    "jersey": "2",
+    "experience": 9
+  },
+  {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "position": "F",
+    "age": 29,
+    "jersey": "1",
+    "experience": 10
+  },
+  {
+    "name": "Nikola Vucevic",
+    "team": "ORL",
+    "position": "C",
+    "age": 36,
+    "jersey": "9",
+    "experience": 16
+  },
+  {
+    "name": "Noah Penda",
+    "team": "ORL",
+    "position": "F",
+    "age": 21,
+    "jersey": "93",
+    "experience": 2
+  },
+  {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "position": "F",
+    "age": 24,
+    "jersey": "5",
+    "experience": 5
+  },
+  {
+    "name": "Tristan da Silva",
+    "team": "ORL",
+    "position": "F",
+    "age": 25,
+    "jersey": "23",
+    "experience": 3
+  },
+  {
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "position": "C",
+    "age": 27,
+    "jersey": "34",
+    "experience": 9
+  },
+  {
+    "name": "Adem Bona",
+    "team": "PHI",
+    "position": "C",
+    "age": 23,
+    "jersey": "30",
+    "experience": 3
+  },
+  {
+    "name": "Anfernee Simons",
+    "team": "PHI",
+    "position": "G",
+    "age": 27,
+    "jersey": "5",
+    "experience": 9
+  },
+  {
+    "name": "Ariel Hukporti",
+    "team": "PHI",
+    "position": "C",
+    "age": 24,
+    "jersey": "55",
+    "experience": 3
+  },
+  {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "position": "F",
+    "age": 30,
+    "jersey": "45",
+    "experience": 8
+  },
+  {
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "position": "F",
+    "age": 23,
+    "jersey": "25",
+    "experience": 5
+  },
+  {
+    "name": "Jabari Walker",
+    "team": "PHI",
+    "position": "F",
+    "age": 24,
+    "jersey": "33",
+    "experience": 5
+  },
+  {
+    "name": "Jaylen Brown",
+    "team": "PHI",
+    "position": "G",
+    "age": 30,
+    "jersey": "7",
+    "experience": 11
+  },
+  {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "position": "C",
+    "age": 32,
+    "jersey": "21",
+    "experience": 11
+  },
+  {
+    "name": "Justin Edwards",
+    "team": "PHI",
+    "position": "F",
+    "age": 22,
+    "jersey": "11",
+    "experience": 3
+  },
+  {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "position": "G",
+    "age": 33,
+    "jersey": "1",
+    "experience": 14
+  },
+  {
+    "name": "Labaron Philon Jr.",
+    "team": "PHI",
+    "position": "G",
+    "age": 21,
+    "jersey": "00",
+    "experience": 0
+  },
+  {
+    "name": "LeBron James",
+    "team": "PHI",
+    "position": "F",
+    "age": 41,
+    "jersey": "23",
+    "experience": 24
+  },
+  {
+    "name": "Tyrese Maxey",
+    "team": "PHI",
+    "position": "G",
+    "age": 26,
+    "jersey": "0",
+    "experience": 7
+  },
+  {
+    "name": "VJ Edgecombe",
+    "team": "PHI",
+    "position": "G",
+    "age": 21,
+    "jersey": "77",
+    "experience": 2
+  },
+  {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "position": "G",
+    "age": 27,
+    "jersey": "12",
+    "experience": 4
+  },
+  {
+    "name": "Devin Booker",
+    "team": "PHX",
+    "position": "G",
+    "age": 30,
+    "jersey": "15",
+    "experience": 12
+  },
+  {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "position": "F",
+    "age": 30,
+    "jersey": "3",
+    "experience": 10
+  },
+  {
+    "name": "Jalen Green",
+    "team": "PHX",
+    "position": "G",
+    "age": 24,
+    "jersey": "4",
+    "experience": 6
+  },
+  {
+    "name": "Jamaree Bouyea",
+    "team": "PHX",
+    "position": "G",
+    "age": 27,
+    "jersey": "17",
+    "experience": 5
+  },
+  {
+    "name": "Jordan Goodwin",
+    "team": "PHX",
+    "position": "G",
+    "age": 28,
+    "jersey": "23",
+    "experience": 6
+  },
+  {
+    "name": "Khaman Maluach",
+    "team": "PHX",
+    "position": "C",
+    "age": 20,
+    "jersey": "10",
+    "experience": 2
+  },
+  {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "position": "F",
+    "age": 19,
+    "jersey": "18",
+    "experience": 0
+  },
+  {
+    "name": "Luke Kennard",
+    "team": "PHX",
+    "position": "G",
+    "age": 30,
+    "jersey": "8",
+    "experience": 10
+  },
+  {
+    "name": "Mark Williams",
+    "team": "PHX",
+    "position": "C",
+    "age": 24,
+    "jersey": "25",
+    "experience": 5
+  },
+  {
+    "name": "Miles Bridges",
+    "team": "PHX",
+    "position": "F",
+    "age": 28,
+    "jersey": "22",
+    "experience": 8
+  },
+  {
+    "name": "Oso Ighodaro",
+    "team": "PHX",
+    "position": "F",
+    "age": 24,
+    "jersey": "11",
+    "experience": 3
+  },
+  {
+    "name": "Rasheer Fleming",
+    "team": "PHX",
+    "position": "F",
+    "age": 22,
+    "jersey": "20",
+    "experience": 2
+  },
+  {
+    "name": "Ryan Dunn",
+    "team": "PHX",
+    "position": "F",
+    "age": 23,
+    "jersey": "0",
+    "experience": 3
+  },
+  {
+    "name": "Branden Carlson",
+    "team": "POR",
+    "position": "C",
+    "age": 27,
+    "jersey": 10,
+    "experience": 2
+  },
+  {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "position": "G",
+    "age": 36,
+    "jersey": "0",
+    "experience": 13
+  },
+  {
+    "name": "Deni Avdija",
+    "team": "POR",
+    "position": "F",
+    "age": 25,
+    "jersey": "8",
+    "experience": 6
+  },
+  {
+    "name": "Donovan Clingan",
+    "team": "POR",
+    "position": "C",
+    "age": 22,
+    "jersey": "23",
+    "experience": 2
+  },
+  {
+    "name": "Ja Morant",
+    "team": "POR",
+    "position": "G",
+    "age": 27,
+    "jersey": "1",
+    "experience": 7
+  },
+  {
+    "name": "Jeremy Sochan",
+    "team": "POR",
+    "position": "F",
+    "age": 23,
+    "jersey": "20",
+    "experience": 4
+  },
+  {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "position": "G",
+    "age": 36,
+    "jersey": "5",
+    "experience": 17
+  },
+  {
+    "name": "Micah Potter",
+    "team": "POR",
+    "position": "C",
+    "age": 28,
+    "jersey": "11",
+    "experience": 4
+  },
+  {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "position": "C",
+    "age": 28,
+    "jersey": "35",
+    "experience": 8
+  },
+  {
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "position": "G",
+    "age": 22,
+    "jersey": "00",
+    "experience": 3
+  },
+  {
+    "name": "Shaedon Sharpe",
+    "team": "POR",
+    "position": "G",
+    "age": 23,
+    "jersey": "17",
+    "experience": 4
+  },
+  {
+    "name": "Sidy Cissoko",
+    "team": "POR",
+    "position": "G",
+    "age": 22,
+    "jersey": "91",
+    "experience": 3
+  },
+  {
+    "name": "Toumani Camara",
+    "team": "POR",
+    "position": "F",
+    "age": 26,
+    "jersey": "33",
+    "experience": 3
+  },
+  {
+    "name": "Vit Krejci",
+    "team": "POR",
+    "position": "G",
+    "age": 26,
+    "jersey": "27",
+    "experience": 5
+  },
+  {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "position": "C",
+    "age": 21,
+    "jersey": "16",
+    "experience": 1
+  },
+  {
+    "name": "Carter Bryant",
+    "team": "SA",
+    "position": "F",
+    "age": 20,
+    "jersey": "11",
+    "experience": 2
+  },
+  {
+    "name": "De'Aaron Fox",
+    "team": "SA",
+    "position": "G",
+    "age": 28,
+    "jersey": "4",
+    "experience": 10
+  },
+  {
+    "name": "Devin Vassell",
+    "team": "SA",
+    "position": "G",
+    "age": 26,
+    "jersey": "24",
+    "experience": 7
+  },
+  {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "position": "G",
+    "age": 20,
+    "jersey": "2",
+    "experience": 2
+  },
+  {
+    "name": "Harrison Barnes",
+    "team": "SA",
+    "position": "F",
+    "age": 34,
+    "jersey": "40",
+    "experience": 15
+  },
+  {
+    "name": "Jayden Quaintance",
+    "team": "SA",
+    "position": "F",
+    "age": 19,
+    "jersey": "22",
+    "experience": 0
+  },
+  {
+    "name": "Jordan McLaughlin",
+    "team": "SA",
+    "position": "G",
+    "age": 30,
+    "jersey": "0",
+    "experience": 8
+  },
+  {
+    "name": "Julian Champagnie",
+    "team": "SA",
+    "position": "F",
+    "age": 25,
+    "jersey": "30",
+    "experience": 5
+  },
+  {
+    "name": "Keldon Johnson",
+    "team": "SA",
+    "position": "F",
+    "age": 27,
+    "jersey": "3",
+    "experience": 8
+  },
+  {
+    "name": "Luke Kornet",
+    "team": "SA",
+    "position": "C",
+    "age": 31,
+    "jersey": "7",
+    "experience": 10
+  },
+  {
+    "name": "Stephon Castle",
+    "team": "SA",
+    "position": "G",
+    "age": 22,
+    "jersey": "5",
+    "experience": 3
+  },
+  {
+    "name": "Tarris Reed Jr.",
+    "team": "SA",
+    "position": "C",
+    "age": 23,
+    "jersey": "10",
+    "experience": 0
+  },
+  {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "position": "F",
+    "age": 34,
+    "jersey": "23",
+    "experience": 16
+  },
+  {
+    "name": "Victor Wembanyama",
+    "team": "SA",
+    "position": "F",
+    "age": 22,
+    "jersey": "1",
+    "experience": 4
+  },
+  {
+    "name": "Alex Karaban",
+    "team": "SAC",
+    "position": "F",
+    "age": 23,
+    "jersey": "33",
+    "experience": 0
+  },
+  {
+    "name": "Ben Simmons",
+    "team": "SAC",
+    "position": "G",
+    "age": 30,
+    "jersey": "25",
+    "experience": 10
+  },
+  {
+    "name": "Daeqwon Plowden",
+    "team": "SAC",
+    "position": "G",
+    "age": 28,
+    "jersey": "29",
+    "experience": 3
+  },
+  {
+    "name": "Darius Acuff Jr.",
+    "team": "SAC",
+    "position": "G",
+    "age": 19,
+    "jersey": "5",
+    "experience": 0
+  },
+  {
+    "name": "De'Andre Hunter",
+    "team": "SAC",
+    "position": "F",
+    "age": 28,
+    "jersey": "15",
+    "experience": 8
+  },
+  {
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "position": "F",
+    "age": 30,
+    "jersey": "11",
+    "experience": 11
+  },
+  {
+    "name": "Dylan Cardwell",
+    "team": "SAC",
+    "position": "C",
+    "age": 24,
+    "jersey": "32",
+    "experience": 2
+  },
+  {
+    "name": "Emanuel Sharp",
+    "team": "SAC",
+    "position": "G",
+    "age": 22,
+    "jersey": "34",
+    "experience": 0
+  },
+  {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "position": "F",
+    "age": 26,
+    "jersey": "13",
+    "experience": 5
+  },
+  {
+    "name": "Malik Monk",
+    "team": "SAC",
+    "position": "G",
+    "age": 28,
+    "jersey": "0",
+    "experience": 10
+  },
+  {
+    "name": "Maxime Raynaud",
+    "team": "SAC",
+    "position": "C",
+    "age": 23,
+    "jersey": "42",
+    "experience": 2
+  },
+  {
+    "name": "Precious Achiuwa",
+    "team": "SAC",
+    "position": "F",
+    "age": 27,
+    "jersey": "9",
+    "experience": 7
+  },
+  {
+    "name": "Zach LaVine",
+    "team": "SAC",
+    "position": "G",
+    "age": 31,
+    "jersey": "8",
+    "experience": 13
+  },
+  {
+    "name": "Alijah Martin",
+    "team": "TOR",
+    "position": "G",
+    "age": 24,
+    "jersey": "55",
+    "experience": 2
+  },
+  {
+    "name": "Allen Graves",
+    "team": "TOR",
+    "position": "F",
+    "age": 20,
+    "jersey": "22",
+    "experience": 0
+  },
+  {
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "position": "F",
+    "age": 21,
+    "jersey": "30",
+    "experience": 2
+  },
+  {
+    "name": "Immanuel Quickley",
+    "team": "TOR",
+    "position": "G",
+    "age": 27,
+    "jersey": "5",
+    "experience": 7
+  },
+  {
+    "name": "Ja'Kobe Walter",
+    "team": "TOR",
+    "position": "G",
+    "age": 22,
+    "jersey": "14",
+    "experience": 3
+  },
+  {
+    "name": "Jaden Bradley",
+    "team": "TOR",
+    "position": "G",
+    "age": 23,
+    "jersey": "8",
+    "experience": 0
+  },
+  {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "position": "C",
+    "age": 31,
+    "jersey": "19",
+    "experience": 11
+  },
+  {
+    "name": "Jamal Shead",
+    "team": "TOR",
+    "position": "G",
+    "age": 24,
+    "jersey": "23",
+    "experience": 3
+  },
+  {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "position": "F",
+    "age": 25,
+    "jersey": "77",
+    "experience": 3
+  },
+  {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "position": "F",
+    "age": 35,
+    "jersey": "2",
+    "experience": 16
+  },
+  {
+    "name": "Kyle Anderson",
+    "team": "TOR",
+    "position": "F",
+    "age": 33,
+    "jersey": "12",
+    "experience": 13
+  },
+  {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "position": "F",
+    "age": 26,
+    "jersey": "9",
+    "experience": 8
+  },
+  {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "position": "F",
+    "age": 25,
+    "jersey": "4",
+    "experience": 6
+  },
+  {
+    "name": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "position": "F",
+    "age": 26,
+    "jersey": "32",
+    "experience": 4
+  },
+  {
+    "name": "Ace Bailey",
+    "team": "UTAH",
+    "position": "G",
+    "age": 20,
+    "jersey": "19",
+    "experience": 2
+  },
+  {
+    "name": "Blake Hinson",
+    "team": "UTAH",
+    "position": "F",
+    "age": 26,
+    "jersey": "25",
+    "experience": 2
+  },
+  {
+    "name": "Brice Sensabaugh",
+    "team": "UTAH",
+    "position": "F",
+    "age": 23,
+    "jersey": "28",
+    "experience": 4
+  },
+  {
+    "name": "Darryn Peterson",
+    "team": "UTAH",
+    "position": "G",
+    "age": 19,
+    "jersey": "22",
+    "experience": 0
+  },
+  {
+    "name": "Isaiah Collier",
+    "team": "UTAH",
+    "position": "G",
+    "age": 22,
+    "jersey": "8",
+    "experience": 3
+  },
+  {
+    "name": "Jaren Jackson Jr.",
+    "team": "UTAH",
+    "position": "F",
+    "age": 27,
+    "jersey": "20",
+    "experience": 9
+  },
+  {
+    "name": "Jaxson Hayes",
+    "team": "UTAH",
+    "position": "C",
+    "age": 26,
+    "jersey": "11",
+    "experience": 8
+  },
+  {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "position": "G",
+    "age": 25,
+    "jersey": "5",
+    "experience": 7
+  },
+  {
+    "name": "Josh Okogie",
+    "team": "UTAH",
+    "position": "G",
+    "age": 28,
+    "jersey": "21",
+    "experience": 9
+  },
+  {
+    "name": "Jusuf Nurkic",
+    "team": "UTAH",
+    "position": "C",
+    "age": 32,
+    "jersey": "30",
+    "experience": 13
+  },
+  {
+    "name": "Keyonte George",
+    "team": "UTAH",
+    "position": "G",
+    "age": 22,
+    "jersey": "3",
+    "experience": 4
+  },
+  {
+    "name": "Kyle Filipowski",
+    "team": "UTAH",
+    "position": "F",
+    "age": 22,
+    "jersey": "2",
+    "experience": 3
+  },
+  {
+    "name": "Lauri Markkanen",
+    "team": "UTAH",
+    "position": "F",
+    "age": 29,
+    "jersey": "23",
+    "experience": 10
+  },
+  {
+    "name": "Mo Bamba",
+    "team": "UTAH",
+    "position": "C",
+    "age": 28,
+    "jersey": "44",
+    "experience": 9
+  },
+  {
+    "name": "Svi Mykhailiuk",
+    "team": "UTAH",
+    "position": "G",
+    "age": 29,
+    "jersey": "10",
+    "experience": 9
+  },
+  {
+    "name": "Tony Bradley",
+    "team": "UTAH",
+    "position": "C",
+    "age": 28,
+    "jersey": "13",
+    "experience": 9
+  },
+  {
+    "name": "Trey Alexander",
+    "team": "UTAH",
+    "position": "G",
+    "age": 23,
+    "jersey": "15",
+    "experience": 3
+  },
+  {
+    "name": "AJ Dybantsa",
+    "team": "WSH",
+    "position": "F",
+    "age": 19,
+    "jersey": "4",
+    "experience": 0
+  },
+  {
+    "name": "Alex Sarr",
+    "team": "WSH",
+    "position": "C",
+    "age": 21,
+    "jersey": "20",
+    "experience": 3
+  },
+  {
+    "name": "Anthony Davis",
+    "team": "WSH",
+    "position": "F",
+    "age": 33,
+    "jersey": "23",
+    "experience": 15
+  },
+  {
+    "name": "Anthony Gill",
+    "team": "WSH",
+    "position": "F",
+    "age": 34,
+    "jersey": "16",
+    "experience": 7
+  },
+  {
+    "name": "Bilal Coulibaly",
+    "team": "WSH",
+    "position": "G",
+    "age": 22,
+    "jersey": "0",
+    "experience": 4
+  },
+  {
+    "name": "Bub Carrington",
+    "team": "WSH",
+    "position": "G",
+    "age": 21,
+    "jersey": "7",
+    "experience": 3
+  },
+  {
+    "name": "Deandre Ayton",
+    "team": "WSH",
+    "position": "C",
+    "age": 28,
+    "jersey": "8",
+    "experience": 9
+  },
+  {
+    "name": "Justin Champagnie",
+    "team": "WSH",
+    "position": "F",
+    "age": 25,
+    "jersey": "9",
+    "experience": 6
+  },
+  {
+    "name": "Khris Middleton",
+    "team": "WSH",
+    "position": "F",
+    "age": 35,
+    "jersey": "22",
+    "experience": 15
+  },
+  {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "position": "F",
+    "age": 22,
+    "jersey": "18",
+    "experience": 3
+  },
+  {
+    "name": "Trae Young",
+    "team": "WSH",
+    "position": "G",
+    "age": 28,
+    "jersey": "3",
+    "experience": 9
+  },
+  {
+    "name": "Tre Johnson",
+    "team": "WSH",
+    "position": "G",
+    "age": 20,
+    "jersey": "12",
+    "experience": 2
+  },
+  {
+    "name": "Tre Mann",
+    "team": "WSH",
+    "position": "G",
+    "age": 25,
+    "jersey": "1",
+    "experience": 6
+  },
+  {
+    "name": "Tristan Vukcevic",
+    "team": "WSH",
+    "position": "F",
+    "age": 23,
+    "jersey": "00",
+    "experience": 4
+  },
+  {
+    "name": "Will Riley",
+    "team": "WSH",
+    "position": "G",
+    "age": 20,
+    "jersey": "27",
+    "experience": 2
+  }
+]

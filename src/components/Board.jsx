@@ -1,7 +1,11 @@
+import { useState, useEffect } from "react";
 import Guess from "./Guess";
-import Confetti from 'react-confetti'
+import UserInput from "./UserInput";
+import Confetti from "react-confetti";
+import players from "../players";
 
 export default function Board() {
+  const answer = Math.ceil(Math.random() * players.length);
   return (
     <section className="game-board-container">
       <div className="game-board">
@@ -14,56 +18,38 @@ export default function Board() {
           <h2>Years in League</h2>
         </div>
         <Guess
-          player={{
-            name: "Jrue Holiday",
-            team: "POR",
-            position: "PG",
-            num: 5,
-            age: 36,
-            years: 17,
-          }}
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
         />
         <Guess
-          player={{
-            name: "Kevin Durant",
-            team: "HOU",
-            position: "F",
-            num: 7,
-            age: 38,
-            years: 18,
-          }}
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
         />
         <Guess
-          player={{
-            name: "Donovan Mitchell",
-            team: "CLE",
-            position: "SG",
-            num: 45,
-            age: 30,
-            years: 9,
-          }}
-        />
-
-        <Guess
-          player={{
-            name: "Jalen Green",
-            team: "NO",
-            position: "SG",
-            num: 4,
-            age: 24,
-            years: 5,
-          }}
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
         />
         <Guess
-          player={{
-            name: "Tyler Herro",
-            team: "MIL",
-            position: "SG",
-            num: 11,
-            age: 26,
-            years: 8,
-          }}
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
         />
+        <Guess
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
+        />
+        <Guess
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
+        />
+        <Guess
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
+        />
+        <Guess
+          answer={answer}
+          player={{ ...players[Math.ceil(Math.random() * players.length)] }}
+        />
+        <UserInput />
       </div>
     </section>
   );

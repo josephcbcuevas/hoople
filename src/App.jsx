@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Board from "./components/Board";
+import players from './players.json'
 
 export default function App() {
   return (

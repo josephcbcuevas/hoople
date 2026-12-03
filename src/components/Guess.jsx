@@ -5,12 +5,8 @@ import players from "../players";
 import Confetti from 'react-confetti'
 import { useWindowSize } from 'react-use'
 
-export default function Guess({ player, answer }) {
+export default function Guess({ player, answer, collator }) {
 const { width, height } = useWindowSize()
-  const collator = new Intl.Collator("en", {
-    ignorePunctuation: true,
-    sensitivity: "base",
-  });
 
   for (let i = 0; i < players.length; i++) {
     if (collator.compare(players[i].name, player) === 0) {
@@ -52,6 +48,7 @@ const { width, height } = useWindowSize()
       }
 
       return (
+        <>
         <section className="guess">
           <h2 className={`guess-player-name ${players[answer] === guess && 'guess-player-name-correct'}`} >{guess.name}</h2>
           <Tile
@@ -111,8 +108,12 @@ const { width, height } = useWindowSize()
               guess.experience != players[answer].experience
             }
           />
-          {players[answer]==guess && <span className="screen"><Confetti height={height} numberOfPieces={300}/></span>}
+          {players[answer]==guess &&
+            <Confetti height={height} numberOfPieces={300}/>}
         </section>
+        {players[answer] === guess && <h3 className='answer-reveal'>The answer is {guess.name}</h3>}
+        </>
+
       )
     }
   }

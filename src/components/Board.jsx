@@ -2,11 +2,19 @@ import { useState, useEffect } from "react";
 import Guess from "./Guess";
 import UserInput from "./UserInput";
 import Confetti from "react-confetti";
+import { nanoid } from "nanoid";
 import players from "../players";
 
 export default function Board() {
-  
-  const [answer, setAnswer] = useState(Math.floor(Math.random()*players.length))
+  const [answer, setAnswer] = useState(
+    Math.floor(Math.random() * players.length),
+  );
+
+  const collator = new Intl.Collator("en", {
+    ignorePunctuation:true,
+    usage:'search',
+    sensitivity:"base"
+  })
 
   console.log(players[answer].name);
   console.log(players[answer].team);
@@ -14,26 +22,33 @@ export default function Board() {
   console.log(players[answer].jersey);
   console.log(players[answer].experience);
 
-const [guessList, setGuessList] = useState([])
+  const [guessList, setGuessList] = useState([]);
+  const allGuesses = guessList.map((guess) => {
+    return <Guess key={nanoid()} answer={answer} player={guess} collator={collator}/>;
+  });
 
-const allGuesses = guessList.map(guess => {
-  return(<Guess key={guess} answer={answer} player={guess}/>)
-})
+  const win = guessList.some((item) => collator.compare(item, players[answer].name)===0);
+  console.log(win)
 
-function submitGuess(form){
-  const name = form.get('player-name')
-  setGuessList(prevGuessList => {
-    return([...prevGuessList, name])
-  })
+function playAgain(){
+  setAnswer(Math.floor(Math.random()*players.length))
+  setGuessList([])
 }
 
-console.log(allGuesses)
+  function submitGuess(form) {
+    const name = form.get("player-name");
+    setGuessList((prevGuessList) => {
+      return [...prevGuessList, name];
+    });
+  }
+
+  console.log(allGuesses);
 
   return (
     <section className="game-board-container">
       <div className="game-board">
         <div className="labels">
-          <h2 style={{ width: "250px" }}>Player</h2>
+          <h2 style={{ width: "250px" }}>PLAYER</h2>
           <h2>CONF.</h2>
           <h2>DIV.</h2>
           <h2>TEAM</h2>
@@ -42,13 +57,12 @@ console.log(allGuesses)
           <h2>AGE</h2>
           <h2>EXP.</h2>
         </div>
-        
+
         {allGuesses}
 
-        <form action={submitGuess}>
-          <input name="player-name" type="text"></input>
-          <br />
-          <button>Guess</button>
+        <form id="submission-field" action={!win ? submitGuess : playAgain}>
+          {!win ? <input name="player-name" type="text"></input> : null}
+          <button>{win ? "Play Again" : "Guess"}</button>
         </form>
       </div>
     </section>

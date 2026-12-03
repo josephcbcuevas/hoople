@@ -26,7 +26,7 @@ export default function Tile(props) {
       return "\u2193";
     } else if (
       props.value === props.guess.jersey &&
-      props.value > props.player.jersey &&
+      parseInt(props.value) > parseInt(props.player.jersey) &&
       props.player.jersey != props.value
     ) {
       return "\u2193";

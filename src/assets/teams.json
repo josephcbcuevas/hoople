@@ -1,0 +1,36 @@
+{
+  "eastern": [
+    "ATL",
+    "BOS",
+    "BKN",
+    "CHA",
+    "CHI",
+    "CLE",
+    "DET",
+    "IND",
+    "MIA",
+    "MIL",
+    "NY",
+    "ORL",
+    "PHI",
+    "TOR",
+    "WSH"
+  ],
+  "western": [
+    "DAL",
+    "DEN",
+    "GS",
+    "HOU",
+    "LAC",
+    "LAL",
+    "MEM",
+    "MIN",
+    "NO",
+    "OKC",
+    "PHX",
+    "POR",
+    "SAC",
+    "SA",
+    "UTAH"
+  ]
+}

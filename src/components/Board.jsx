@@ -1,4 +1,5 @@
 import Guess from "./Guess";
+import Confetti from 'react-confetti'
 
 export default function Board() {
   return (

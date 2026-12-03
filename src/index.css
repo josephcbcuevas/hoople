@@ -39,6 +39,15 @@ main {
   height: 100px;
 }
 
+.guess-player-name{
+  width:250px;
+}
+
+.guess-player-name-correct{
+  text-decoration:underline;
+  color:#44ce82;
+}
+
 .tile {
   background-color: #dedee0;
   border: 3px solid gray;
@@ -56,4 +65,12 @@ main {
 
 .partial {
   background-color: #ffc600;
+}
+
+.screen{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:100vh;
 }

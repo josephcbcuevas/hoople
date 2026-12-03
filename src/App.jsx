@@ -7,8 +7,8 @@ export default function App() {
     <main>
       <h1>Hoople</h1>
       <p>
-        Try to guess the mystery NBA player in 5 tries. After each guess, Hoople
-        compares your player to the mystery player by team, conference,
+        Try to guess the mystery NBA player. After each guess, Hoople
+        compares your player to the mystery player by team, conference, division,
         position, jersey number and years in the league. Green means an exact
         match, yellow means you're close, and arrows show whether the number or
         years are higher or lower.

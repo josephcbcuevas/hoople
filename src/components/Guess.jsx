@@ -2,87 +2,118 @@ import { useState, useEffect } from "react";
 import Tile from "./Tile";
 import Teams from "../assets/teams";
 import players from "../players";
+import Confetti from 'react-confetti'
+import { useWindowSize } from 'react-use'
 
-export default function Guess(props) {
-  function isSameConference() {
-    return (
-      (Teams.eastern.includes(props.player.team) &&
-        Teams.eastern.includes(players[props.answer].team) &&
-        players[props.answer].team !== props.player.team) ||
-      (Teams.western.includes(props.player.team) &&
-        Teams.western.includes(players[props.answer].team) &&
-        players[props.answer].team !== props.player.team)
-    );
-  }
+export default function Guess({ player, answer }) {
+const { width, height } = useWindowSize()
+  const collator = new Intl.Collator("en", {
+    ignorePunctuation: true,
+    sensitivity: "base",
+  });
 
-  function isPosition() {
-    if (players[props.answer].position.includes("G")) {
+  for (let i = 0; i < players.length; i++) {
+    if (collator.compare(players[i].name, player) === 0) {
+      const guess = players[i];
+
+      function isSameConference() {
+        return (
+          (Teams.eastern.includes(guess.team) &&
+            Teams.eastern.includes(players[answer].team) &&
+            players[answer].division !== guess.division) ||
+          (Teams.western.includes(guess.team) &&
+            Teams.western.includes(players[answer].team) &&
+            players[answer].division !== guess.division)
+        );
+      }
+
+      function isSameDivision() {
+        return (
+            players[answer].division === guess.division && players[answer].team != guess.team
+        );
+      }
+
+      function isPosition() {
+        if (players[answer].position.includes("G")) {
+          return (
+            guess.position.includes("G") &&
+            guess.position != players[answer].position
+          );
+        } else if (players[answer].position.includes("F")) {
+          return (
+            guess.position.includes("F") &&
+            guess.position != players[answer].position
+          );
+        }
+      }
+
+      function isWithinRange(guess, answer, range) {
+        return Math.abs(guess - answer) <= range;
+      }
+
       return (
-        props.player.position.includes("G") &&
-        props.player.position != players[props.answer].position
-      );
-    } else if (players[props.answer].position.includes("F")) {
-      return (
-        props.player.position.includes("F") &&
-        props.player.position != players[props.answer].position
-      );
+        <section className="guess">
+          <h2 className={`guess-player-name ${players[answer] === guess && 'guess-player-name-correct'}`} >{guess.name}</h2>
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.conference}
+            isCorrect={guess.conference == players[answer].conference}
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.division}
+            isCorrect={guess.division == players[answer].division}
+            isPartial={isSameConference()}
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.team}
+            isCorrect={guess.team == players[answer].team}
+            isPartial={isSameDivision()}
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.position}
+            isCorrect={guess.position == players[answer].position}
+            isPartial={isPosition()}
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.jersey}
+            isCorrect={guess.jersey == players[answer].jersey}
+            isPartial={
+              isWithinRange(guess.jersey, players[answer].jersey, 5) &&
+              guess.jersey != players[answer].jersey
+            }
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.age}
+            isCorrect={guess.age == players[answer].age}
+            isPartial={
+              isWithinRange(guess.age, players[answer].age, 3) &&
+              guess.age != players[answer].age
+            }
+          />
+          <Tile
+            player={players[answer]}
+            guess={guess}
+            value={guess.experience}
+            isCorrect={guess.experience == players[answer].experience}
+            isPartial={
+              isWithinRange(guess.experience, players[answer].experience, 3) &&
+              guess.experience != players[answer].experience
+            }
+          />
+          {players[answer]==guess && <span className="screen"><Confetti height={height} numberOfPieces={300}/></span>}
+        </section>
+      )
     }
   }
-
-  function isWithinRange(guess, answer, range) {
-    return Math.abs(guess - answer) <= range;
-  }
-
-  return (
-    <section className="guess">
-      <h2 style={{ width: "250px" }}>{props.player.name}</h2>
-      <Tile
-        player={players[props.answer]}
-        guess={props.player}
-        value={props.player.team}
-        isCorrect={props.player.team == players[props.answer].team}
-        isPartial={isSameConference()}
-      />
-      <Tile
-        player={players[props.answer]}
-        guess={props.player}
-        value={props.player.position}
-        isCorrect={props.player.position == players[props.answer].position}
-        isPartial={isPosition()}
-      />
-      <Tile
-        player={players[props.answer]}
-        guess={props.player}
-        value={props.player.jersey}
-        isCorrect={props.player.jersey == players[props.answer].jersey}
-        isPartial={
-          isWithinRange(props.player.jersey, players[props.answer].jersey, 10) &&
-          props.player.jersey != props.answer.jersey
-        }
-      />
-      <Tile
-        player={players[props.answer]}
-        guess={props.player}
-        value={props.player.age}
-        isCorrect={props.player.age == players[props.answer].age}
-        isPartial={
-          isWithinRange(props.player.age, players[props.answer].age, 3) &&
-          props.player.age != players[props.answer].age
-        }
-      />
-      <Tile
-        player={players[props.answer]}
-        guess={props.player}
-        value={props.player.experience}
-        isCorrect={props.player.experience == players[props.answer].experience}
-        isPartial={
-          isWithinRange(
-            props.player.experience,
-            players[props.answer].experience,
-            3,
-          ) && props.player.experience != players[props.answer].experience
-        }
-      />
-    </section>
-  );
 }

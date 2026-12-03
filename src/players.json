@@ -2,6 +2,8 @@
   {
     "name": "Aaron Wiggins",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 27,
     "jersey": "2",
@@ -10,6 +12,8 @@
   {
     "name": "Asa Newell",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 20,
     "jersey": "14",
@@ -18,6 +22,8 @@
   {
     "name": "CJ McCollum",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 35,
     "jersey": "3",
@@ -26,6 +32,8 @@
   {
     "name": "Corey Kispert",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 27,
     "jersey": "24",
@@ -34,6 +42,8 @@
   {
     "name": "Dorian Finney-Smith",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 33,
     "jersey": "8",
@@ -42,6 +52,8 @@
   {
     "name": "Dyson Daniels",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 23,
     "jersey": "5",
@@ -50,6 +62,8 @@
   {
     "name": "Henri Veesaar",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 22,
     "jersey": "13",
@@ -58,6 +72,8 @@
   {
     "name": "Jalen Johnson",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 24,
     "jersey": "1",
@@ -66,6 +82,8 @@
   {
     "name": "Jock Landale",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 30,
     "jersey": "31",
@@ -74,6 +92,8 @@
   {
     "name": "Keshon Gilbert",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 23,
     "jersey": "51",
@@ -82,6 +102,8 @@
   {
     "name": "Kingston Flemings",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 19,
     "jersey": "4",
@@ -90,6 +112,8 @@
   {
     "name": "Kobe Johnson",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 23,
     "jersey": "12",
@@ -98,6 +122,8 @@
   {
     "name": "Luguentz Dort",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 27,
     "jersey": "0",
@@ -106,6 +132,8 @@
   {
     "name": "Mouhamed Gueye",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 23,
     "jersey": "18",
@@ -114,6 +142,8 @@
   {
     "name": "Nickeil Alexander-Walker",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 28,
     "jersey": "7",
@@ -122,6 +152,8 @@
   {
     "name": "Onyeka Okongwu",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 25,
     "jersey": "17",
@@ -130,6 +162,8 @@
   {
     "name": "Zuby Ejiofor",
     "team": "ATL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 22,
     "jersey": "20",
@@ -138,6 +172,8 @@
   {
     "name": "Ben Saraf",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 20,
     "jersey": "77",
@@ -146,6 +182,8 @@
   {
     "name": "Danny Wolf",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 22,
     "jersey": "2",
@@ -154,6 +192,8 @@
   {
     "name": "Day'Ron Sharpe",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 25,
     "jersey": "20",
@@ -162,6 +202,8 @@
   {
     "name": "Drake Powell",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 21,
     "jersey": "4",
@@ -170,6 +212,8 @@
   {
     "name": "Egor Demin",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 20,
     "jersey": "8",
@@ -178,6 +222,8 @@
   {
     "name": "Josh Minott",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 23,
     "jersey": "00",
@@ -186,6 +232,8 @@
   {
     "name": "Joshua Jefferson",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 23,
     "jersey": "9",
@@ -194,6 +242,8 @@
   {
     "name": "Julius Randle",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 31,
     "jersey": "30",
@@ -202,6 +252,8 @@
   {
     "name": "Keon Ellis",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 26,
     "jersey": "1",
@@ -210,6 +262,8 @@
   {
     "name": "Michael Porter Jr.",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 28,
     "jersey": "17",
@@ -218,6 +272,8 @@
   {
     "name": "Mikel Brown Jr.",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 20,
     "jersey": "0",
@@ -226,6 +282,8 @@
   {
     "name": "Moritz Wagner",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 29,
     "jersey": "13",
@@ -234,6 +292,8 @@
   {
     "name": "Noah Clowney",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 22,
     "jersey": "21",
@@ -242,6 +302,8 @@
   {
     "name": "Nolan Traore",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 20,
     "jersey": "10",
@@ -250,6 +312,8 @@
   {
     "name": "Terance Mann",
     "team": "BKN",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 30,
     "jersey": "14",
@@ -258,6 +322,8 @@
   {
     "name": "Baylor Scheierman",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 26,
     "jersey": "55",
@@ -266,6 +332,8 @@
   {
     "name": "Chris Cenac Jr.",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 19,
     "jersey": "12",
@@ -274,6 +342,8 @@
   {
     "name": "Derrick White",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 32,
     "jersey": "9",
@@ -282,6 +352,8 @@
   {
     "name": "Hugo Gonzalez",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 20,
     "jersey": "28",
@@ -290,6 +362,8 @@
   {
     "name": "Jayson Tatum",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 28,
     "jersey": "0",
@@ -298,6 +372,8 @@
   {
     "name": "Jordan Walsh",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 22,
     "jersey": "27",
@@ -306,6 +382,8 @@
   {
     "name": "Luka Garza",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 27,
     "jersey": "52",
@@ -314,6 +392,8 @@
   {
     "name": "Mike Conley",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 39,
     "jersey": "45",
@@ -322,6 +402,8 @@
   {
     "name": "Mitchell Robinson",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 28,
     "jersey": "4",
@@ -330,6 +412,8 @@
   {
     "name": "Neemias Queta",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 27,
     "jersey": "88",
@@ -338,6 +422,8 @@
   {
     "name": "Paul George",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 36,
     "jersey": "13",
@@ -346,6 +432,8 @@
   {
     "name": "Payton Pritchard",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 28,
     "jersey": "11",
@@ -354,6 +442,8 @@
   {
     "name": "Ron Harper Jr.",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 26,
     "jersey": "8",
@@ -362,6 +452,8 @@
   {
     "name": "Sam Hauser",
     "team": "BOS",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 28,
     "jersey": "30",
@@ -370,6 +462,8 @@
   {
     "name": "Brandon Miller",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 23,
     "jersey": "24",
@@ -378,6 +472,8 @@
   {
     "name": "Christian Anderson",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 20,
     "jersey": "5",
@@ -386,6 +482,8 @@
   {
     "name": "Coby White",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 26,
     "jersey": "3",
@@ -394,6 +492,8 @@
   {
     "name": "Dennis Schroder",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 33,
     "jersey": "17",
@@ -402,6 +502,8 @@
   {
     "name": "Grant Williams",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 27,
     "jersey": "2",
@@ -410,6 +512,8 @@
   {
     "name": "Grayson Allen",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 31,
     "jersey": "8",
@@ -418,6 +522,8 @@
   {
     "name": "Hannes Steinbach",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 20,
     "jersey": "22",
@@ -426,6 +532,8 @@
   {
     "name": "Kon Knueppel",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 21,
     "jersey": "7",
@@ -434,6 +542,8 @@
   {
     "name": "Liam McNeeley",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 21,
     "jersey": "33",
@@ -442,6 +552,8 @@
   {
     "name": "Moussa Diabate",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 24,
     "jersey": "14",
@@ -450,6 +562,8 @@
   {
     "name": "Naz Reid",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 27,
     "jersey": "0",
@@ -458,6 +572,8 @@
   {
     "name": "Royce O'Neale",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 33,
     "jersey": "00",
@@ -466,6 +582,8 @@
   {
     "name": "Ryan Kalkbrenner",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 24,
     "jersey": "11",
@@ -474,6 +592,8 @@
   {
     "name": "Sion James",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 23,
     "jersey": "4",
@@ -482,6 +602,8 @@
   {
     "name": "Tidjane Salaun",
     "team": "CHA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 21,
     "jersey": "31",
@@ -490,6 +612,8 @@
   {
     "name": "Buddy Hield",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 33,
     "jersey": "7",
@@ -498,6 +622,8 @@
   {
     "name": "Caleb Wilson",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 20,
     "jersey": "8",
@@ -506,6 +632,8 @@
   {
     "name": "Dailyn Swain",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 21,
     "jersey": "5",
@@ -514,6 +642,8 @@
   {
     "name": "Isaac Okoro",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 25,
     "jersey": "35",
@@ -522,6 +652,8 @@
   {
     "name": "Jalen Smith",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 26,
     "jersey": "25",
@@ -530,6 +662,8 @@
   {
     "name": "Josh Giddey",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 24,
     "jersey": "3",
@@ -538,6 +672,8 @@
   {
     "name": "Leonard Miller",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 23,
     "jersey": "11",
@@ -546,6 +682,8 @@
   {
     "name": "Matas Buzelis",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 22,
     "jersey": "14",
@@ -554,6 +692,8 @@
   {
     "name": "Nic Claxton",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 27,
     "jersey": "9",
@@ -562,6 +702,8 @@
   {
     "name": "Noa Essengue",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 19,
     "jersey": "2",
@@ -570,6 +712,8 @@
   {
     "name": "Norman Powell",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 33,
     "jersey": "24",
@@ -578,6 +722,8 @@
   {
     "name": "Orlando Robinson",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 26,
     "jersey": "00",
@@ -586,6 +732,8 @@
   {
     "name": "Patrick Williams",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 25,
     "jersey": "44",
@@ -594,6 +742,8 @@
   {
     "name": "Tre Jones",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 26,
     "jersey": "30",
@@ -602,6 +752,8 @@
   {
     "name": "Zach Collins",
     "team": "CHI",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 29,
     "jersey": "12",
@@ -610,6 +762,8 @@
   {
     "name": "Craig Porter Jr.",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 26,
     "jersey": "9",
@@ -618,6 +772,8 @@
   {
     "name": "Donovan Mitchell",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 30,
     "jersey": "45",
@@ -626,6 +782,8 @@
   {
     "name": "Evan Mobley",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 25,
     "jersey": "4",
@@ -634,6 +792,8 @@
   {
     "name": "James Harden",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 37,
     "jersey": "1",
@@ -642,6 +802,8 @@
   {
     "name": "Jarrett Allen",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 28,
     "jersey": "31",
@@ -650,6 +812,8 @@
   {
     "name": "Jaylon Tyson",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 23,
     "jersey": "20",
@@ -658,6 +822,8 @@
   {
     "name": "Khalifa Diop",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 24,
     "jersey": "18",
@@ -666,6 +832,8 @@
   {
     "name": "Mario Hezonja",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 31,
     "jersey": "33",
@@ -674,6 +842,8 @@
   {
     "name": "Meleek Thomas",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 20,
     "jersey": "15",
@@ -682,6 +852,8 @@
   {
     "name": "Nae'Qwan Tomlin",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 25,
     "jersey": "35",
@@ -690,6 +862,8 @@
   {
     "name": "Olivier Sarr",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 27,
     "jersey": "33",
@@ -698,6 +872,8 @@
   {
     "name": "Peyton Watson",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 24,
     "jersey": "8",
@@ -706,6 +882,8 @@
   {
     "name": "Sam Merrill",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 30,
     "jersey": "5",
@@ -714,6 +892,8 @@
   {
     "name": "Thomas Bryant",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 29,
     "jersey": "3",
@@ -722,6 +902,8 @@
   {
     "name": "Tristan Enaruna",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 25,
     "jersey": "21",
@@ -730,6 +912,8 @@
   {
     "name": "Tyrese Proctor",
     "team": "CLE",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 22,
     "jersey": "24",
@@ -738,6 +922,8 @@
   {
     "name": "Caleb Martin",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 31,
     "jersey": "16",
@@ -746,6 +932,8 @@
   {
     "name": "Cooper Flagg",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 19,
     "jersey": "32",
@@ -754,6 +942,8 @@
   {
     "name": "Daniel Gafford",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 28,
     "jersey": "21",
@@ -762,6 +952,8 @@
   {
     "name": "Dereck Lively II",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 22,
     "jersey": "2",
@@ -770,6 +962,8 @@
   {
     "name": "Kyrie Irving",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 34,
     "jersey": "11",
@@ -778,6 +972,8 @@
   {
     "name": "Marcus Sasser",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 26,
     "jersey": "8",
@@ -786,6 +982,8 @@
   {
     "name": "Max Christie",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 23,
     "jersey": "0",
@@ -794,6 +992,8 @@
   {
     "name": "Morez Johnson Jr.",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 20,
     "jersey": "14",
@@ -802,6 +1002,8 @@
   {
     "name": "Moussa Cisse",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 24,
     "jersey": "30",
@@ -810,6 +1012,8 @@
   {
     "name": "Naji Marshall",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 28,
     "jersey": "3",
@@ -818,6 +1022,8 @@
   {
     "name": "P.J. Washington",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 28,
     "jersey": "25",
@@ -826,6 +1032,8 @@
   {
     "name": "Santi Aldama",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "34",
@@ -834,6 +1042,8 @@
   {
     "name": "Sergio de Larrea",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 20,
     "jersey": "55",
@@ -842,6 +1052,8 @@
   {
     "name": "Tarik Biberovic",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "13",
@@ -850,6 +1062,8 @@
   {
     "name": "Zaccharie Risacher",
     "team": "DAL",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 21,
     "jersey": "10",
@@ -858,6 +1072,8 @@
   {
     "name": "Aaron Gordon",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 31,
     "jersey": "32",
@@ -866,6 +1082,8 @@
   {
     "name": "Alpha Diallo",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 29,
     "jersey": "11",
@@ -874,6 +1092,8 @@
   {
     "name": "Cameron Johnson",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 30,
     "jersey": "23",
@@ -882,6 +1102,8 @@
   {
     "name": "Christian Braun",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "0",
@@ -890,6 +1112,8 @@
   {
     "name": "DaRon Holmes II",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 24,
     "jersey": "14",
@@ -898,6 +1122,8 @@
   {
     "name": "DeMar DeRozan",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 37,
     "jersey": "10",
@@ -906,6 +1132,8 @@
   {
     "name": "Jamal Murray",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 29,
     "jersey": "27",
@@ -914,6 +1142,8 @@
   {
     "name": "Julian Strawther",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 24,
     "jersey": "1",
@@ -922,6 +1152,8 @@
   {
     "name": "Marvin Bagley III",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 27,
     "jersey": "3",
@@ -930,6 +1162,8 @@
   {
     "name": "Nikola Jokic",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 31,
     "jersey": "15",
@@ -938,6 +1172,8 @@
   {
     "name": "Spencer Jones",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 25,
     "jersey": "21",
@@ -946,6 +1182,8 @@
   {
     "name": "Trevon Brazile",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 23,
     "jersey": "7",
@@ -954,6 +1192,8 @@
   {
     "name": "Tyus Jones",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 30,
     "jersey": "5",
@@ -962,6 +1202,8 @@
   {
     "name": "Zeke Nnaji",
     "team": "DEN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 25,
     "jersey": "22",
@@ -970,6 +1212,8 @@
   {
     "name": "Ausar Thompson",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 23,
     "jersey": "9",
@@ -978,6 +1222,8 @@
   {
     "name": "Cade Cunningham",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 25,
     "jersey": "2",
@@ -986,6 +1232,8 @@
   {
     "name": "Chaz Lanier",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 24,
     "jersey": "8",
@@ -994,6 +1242,8 @@
   {
     "name": "Daniss Jenkins",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 25,
     "jersey": "24",
@@ -1002,6 +1252,8 @@
   {
     "name": "Duncan Robinson",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 32,
     "jersey": "55",
@@ -1010,6 +1262,8 @@
   {
     "name": "Ebuka Okorie",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 19,
     "jersey": "23",
@@ -1018,6 +1272,8 @@
   {
     "name": "Isaiah Joe",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 27,
     "jersey": "17",
@@ -1026,6 +1282,8 @@
   {
     "name": "Jalen Duren",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 23,
     "jersey": "0",
@@ -1034,6 +1292,8 @@
   {
     "name": "Javonte Green",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 33,
     "jersey": "31",
@@ -1042,6 +1302,8 @@
   {
     "name": "John Collins",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 29,
     "jersey": "20",
@@ -1050,6 +1312,8 @@
   {
     "name": "Kevin Huerter",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 28,
     "jersey": "27",
@@ -1058,6 +1322,8 @@
   {
     "name": "Paul Reed",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 27,
     "jersey": "7",
@@ -1066,6 +1332,8 @@
   {
     "name": "Ronald Holland II",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 21,
     "jersey": "5",
@@ -1074,6 +1342,8 @@
   {
     "name": "Taurean Prince",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 32,
     "jersey": "12",
@@ -1082,6 +1352,8 @@
   {
     "name": "Tolu Smith",
     "team": "DET",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 26,
     "jersey": "35",
@@ -1090,6 +1362,8 @@
   {
     "name": "Al Horford",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 40,
     "jersey": "20",
@@ -1098,6 +1372,8 @@
   {
     "name": "Brandin Podziemski",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 23,
     "jersey": "2",
@@ -1106,6 +1382,8 @@
   {
     "name": "Brandon Williams",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 27,
     "jersey": "12",
@@ -1114,6 +1392,8 @@
   {
     "name": "Charles Bassey",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 26,
     "jersey": "28",
@@ -1122,6 +1402,8 @@
   {
     "name": "De'Anthony Melton",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 28,
     "jersey": "8",
@@ -1130,6 +1412,8 @@
   {
     "name": "Draymond Green",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 36,
     "jersey": "23",
@@ -1138,6 +1422,8 @@
   {
     "name": "Gary Payton II",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 33,
     "jersey": "0",
@@ -1146,6 +1432,8 @@
   {
     "name": "Georges Niang",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 33,
     "jersey": "32",
@@ -1154,6 +1442,8 @@
   {
     "name": "Gui Santos",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 24,
     "jersey": "15",
@@ -1162,6 +1452,8 @@
   {
     "name": "Jimmy Butler III",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 37,
     "jersey": "10",
@@ -1170,6 +1462,8 @@
   {
     "name": "Kristaps Porzingis",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 31,
     "jersey": "7",
@@ -1178,6 +1472,8 @@
   {
     "name": "Moses Moody",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 24,
     "jersey": "4",
@@ -1186,6 +1482,8 @@
   {
     "name": "Stephen Curry",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 38,
     "jersey": "30",
@@ -1194,6 +1492,8 @@
   {
     "name": "Will Richard",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 23,
     "jersey": "3",
@@ -1202,6 +1502,8 @@
   {
     "name": "Yaxel Lendeborg",
     "team": "GS",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 24,
     "jersey": "1",
@@ -1210,6 +1512,8 @@
   {
     "name": "Alperen Sengun",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 24,
     "jersey": "28",
@@ -1218,6 +1522,8 @@
   {
     "name": "Amen Thompson",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 23,
     "jersey": "1",
@@ -1226,6 +1532,8 @@
   {
     "name": "Bogdan Bogdanovic",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 34,
     "jersey": "31",
@@ -1234,6 +1542,8 @@
   {
     "name": "Bruce Thornton",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 23,
     "jersey": "2",
@@ -1242,6 +1552,8 @@
   {
     "name": "Clint Capela",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 32,
     "jersey": "30",
@@ -1250,6 +1562,8 @@
   {
     "name": "Fred VanVleet",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 32,
     "jersey": "5",
@@ -1258,6 +1572,8 @@
   {
     "name": "Isaiah Crawford",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "27",
@@ -1266,6 +1582,8 @@
   {
     "name": "Jabari Smith Jr.",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 23,
     "jersey": "10",
@@ -1274,6 +1592,8 @@
   {
     "name": "Jae'Sean Tate",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 31,
     "jersey": "8",
@@ -1282,6 +1602,8 @@
   {
     "name": "Kevin Durant",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 38,
     "jersey": "7",
@@ -1290,6 +1612,8 @@
   {
     "name": "Marcus Smart",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 32,
     "jersey": "36",
@@ -1298,6 +1622,8 @@
   {
     "name": "Reed Sheppard",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 22,
     "jersey": "15",
@@ -1306,6 +1632,8 @@
   {
     "name": "Steven Adams",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 33,
     "jersey": "12",
@@ -1314,6 +1642,8 @@
   {
     "name": "Tari Eason",
     "team": "HOU",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "17",
@@ -1322,6 +1652,8 @@
   {
     "name": "Aaron Nesmith",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 27,
     "jersey": "23",
@@ -1330,6 +1662,8 @@
   {
     "name": "Andrew Nembhard",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 26,
     "jersey": "2",
@@ -1338,6 +1672,8 @@
   {
     "name": "Ben Sheppard",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 25,
     "jersey": "26",
@@ -1346,6 +1682,8 @@
   {
     "name": "Ivica Zubac",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 29,
     "jersey": "40",
@@ -1354,6 +1692,8 @@
   {
     "name": "Jarace Walker",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 23,
     "jersey": "5",
@@ -1362,6 +1702,8 @@
   {
     "name": "Jay Huff",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 29,
     "jersey": "32",
@@ -1370,6 +1712,8 @@
   {
     "name": "Johnny Furphy",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 21,
     "jersey": "12",
@@ -1378,6 +1722,8 @@
   {
     "name": "Kelly Oubre Jr.",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 30,
     "jersey": "10",
@@ -1386,6 +1732,8 @@
   {
     "name": "Larry Nance Jr.",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 33,
     "jersey": "22",
@@ -1394,6 +1742,8 @@
   {
     "name": "Obi Toppin",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 28,
     "jersey": "1",
@@ -1402,6 +1752,8 @@
   {
     "name": "Pascal Siakam",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 32,
     "jersey": "43",
@@ -1410,6 +1762,8 @@
   {
     "name": "Quenton Jackson",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 28,
     "jersey": "29",
@@ -1418,6 +1772,8 @@
   {
     "name": "T.J. McConnell",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 34,
     "jersey": "9",
@@ -1426,6 +1782,8 @@
   {
     "name": "Tyrese Haliburton",
     "team": "IND",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 26,
     "jersey": "0",
@@ -1434,6 +1792,8 @@
   {
     "name": "Baba Miller",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 22,
     "jersey": "18",
@@ -1442,6 +1802,8 @@
   {
     "name": "Blake Wesley",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 23,
     "jersey": "20",
@@ -1450,6 +1812,8 @@
   {
     "name": "Bradley Beal",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 33,
     "jersey": "3",
@@ -1458,6 +1822,8 @@
   {
     "name": "Brandon Ingram",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 29,
     "jersey": "7",
@@ -1466,6 +1832,8 @@
   {
     "name": "Brook Lopez",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 38,
     "jersey": "11",
@@ -1474,6 +1842,8 @@
   {
     "name": "Darius Garland",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 26,
     "jersey": "10",
@@ -1482,6 +1852,8 @@
   {
     "name": "Derrick Jones Jr.",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 29,
     "jersey": "5",
@@ -1490,6 +1862,8 @@
   {
     "name": "Gradey Dick",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 23,
     "jersey": "9",
@@ -1498,6 +1872,8 @@
   {
     "name": "Isaiah Jackson",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 24,
     "jersey": "23",
@@ -1506,6 +1882,8 @@
   {
     "name": "Jordan Miller",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 26,
     "jersey": "22",
@@ -1514,6 +1892,8 @@
   {
     "name": "Keaton Wagler",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 19,
     "jersey": "1",
@@ -1522,6 +1902,8 @@
   {
     "name": "Kobe Sanders",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 24,
     "jersey": "4",
@@ -1530,6 +1912,8 @@
   {
     "name": "Kris Dunn",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 32,
     "jersey": "8",
@@ -1538,6 +1922,8 @@
   {
     "name": "Max Strus",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 30,
     "jersey": "31",
@@ -1546,6 +1932,8 @@
   {
     "name": "Rui Hachimura",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 28,
     "jersey": "28",
@@ -1554,6 +1942,8 @@
   {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 23,
     "jersey": "14",
@@ -1562,6 +1952,8 @@
   {
     "name": "AK Okereke",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 23,
     "jersey": "31",
@@ -1570,6 +1962,8 @@
   {
     "name": "Adou Thiero",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 22,
     "jersey": "1",
@@ -1578,6 +1972,8 @@
   {
     "name": "Austin Reaves",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 28,
     "jersey": "15",
@@ -1586,6 +1982,8 @@
   {
     "name": "Bronny James",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 22,
     "jersey": "9",
@@ -1594,6 +1992,8 @@
   {
     "name": "Cameron Carr",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 21,
     "jersey": "43",
@@ -1602,6 +2002,8 @@
   {
     "name": "Collin Sexton",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 27,
     "jersey": "10",
@@ -1610,6 +2012,8 @@
   {
     "name": "Jaden Hardy",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 24,
     "jersey": "7",
@@ -1618,6 +2022,8 @@
   {
     "name": "Jake LaRavia",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 25,
     "jersey": "12",
@@ -1626,6 +2032,8 @@
   {
     "name": "Jarred Vanderbilt",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 27,
     "jersey": "2",
@@ -1634,6 +2042,8 @@
   {
     "name": "Kevon Looney",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 30,
     "jersey": "55",
@@ -1642,6 +2052,8 @@
   {
     "name": "Luka Doncic",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 27,
     "jersey": "77",
@@ -1650,6 +2062,8 @@
   {
     "name": "Matisse Thybulle",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 29,
     "jersey": "4",
@@ -1658,6 +2072,8 @@
   {
     "name": "Quentin Grimes",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 26,
     "jersey": "5",
@@ -1666,6 +2082,8 @@
   {
     "name": "Sandro Mamukelashvili",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 27,
     "jersey": "54",
@@ -1674,6 +2092,8 @@
   {
     "name": "Walker Kessler",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 25,
     "jersey": "14",
@@ -1682,6 +2102,8 @@
   {
     "name": "Ziaire Williams",
     "team": "LAL",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 25,
     "jersey": "11",
@@ -1690,6 +2112,8 @@
   {
     "name": "Cam Spencer",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 26,
     "jersey": "24",
@@ -1698,6 +2122,8 @@
   {
     "name": "Cameron Boozer",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 19,
     "jersey": "27",
@@ -1706,6 +2132,8 @@
   {
     "name": "Cedric Coward",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 23,
     "jersey": "23",
@@ -1714,6 +2142,8 @@
   {
     "name": "GG Jackson",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 21,
     "jersey": "45",
@@ -1722,6 +2152,8 @@
   {
     "name": "Isaiah Stewart",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 25,
     "jersey": "28",
@@ -1730,6 +2162,8 @@
   {
     "name": "Jaylen Wells",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 23,
     "jersey": "0",
@@ -1738,6 +2172,8 @@
   {
     "name": "Jerami Grant",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 32,
     "jersey": "3",
@@ -1746,6 +2182,8 @@
   {
     "name": "Karim Lopez",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 19,
     "jersey": "35",
@@ -1754,6 +2192,8 @@
   {
     "name": "Kris Murray",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 26,
     "jersey": "17",
@@ -1762,6 +2202,8 @@
   {
     "name": "Olivier-Maxence Prosper",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 24,
     "jersey": "18",
@@ -1770,6 +2212,8 @@
   {
     "name": "Quinten Post",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 26,
     "jersey": "41",
@@ -1778,6 +2222,8 @@
   {
     "name": "Scotty Pippen Jr.",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 26,
     "jersey": "1",
@@ -1786,6 +2232,8 @@
   {
     "name": "Taylor Hendricks",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 23,
     "jersey": "22",
@@ -1794,6 +2242,8 @@
   {
     "name": "Ty Jerome",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 29,
     "jersey": "2",
@@ -1802,6 +2252,8 @@
   {
     "name": "Zach Edey",
     "team": "MEM",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 24,
     "jersey": "14",
@@ -1810,6 +2262,8 @@
   {
     "name": "Andrew Wiggins",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 31,
     "jersey": "22",
@@ -1818,6 +2272,8 @@
   {
     "name": "Bam Adebayo",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 29,
     "jersey": "13",
@@ -1826,6 +2282,8 @@
   {
     "name": "Bobby Portis",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 31,
     "jersey": "95",
@@ -1834,6 +2292,8 @@
   {
     "name": "Davion Mitchell",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 28,
     "jersey": "2",
@@ -1842,6 +2302,8 @@
   {
     "name": "Dru Smith",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 28,
     "jersey": "12",
@@ -1850,6 +2312,8 @@
   {
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 31,
     "jersey": "7",
@@ -1858,6 +2322,8 @@
   {
     "name": "Klay Thompson",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 36,
     "jersey": "11",
@@ -1866,6 +2332,8 @@
   {
     "name": "Myron Gardner",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 25,
     "jersey": "15",
@@ -1874,6 +2342,8 @@
   {
     "name": "Nick Richards",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 28,
     "jersey": "8",
@@ -1882,6 +2352,8 @@
   {
     "name": "Nikola Jovic",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 23,
     "jersey": "5",
@@ -1890,6 +2362,8 @@
   {
     "name": "Pelle Larsson",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 25,
     "jersey": "9",
@@ -1898,6 +2372,8 @@
   {
     "name": "Ryan Conwell",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 22,
     "jersey": "4",
@@ -1906,6 +2382,8 @@
   {
     "name": "Simone Fontecchio",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 30,
     "jersey": "0",
@@ -1914,6 +2392,8 @@
   {
     "name": "Tim Hardaway Jr.",
     "team": "MIA",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 34,
     "jersey": "10",
@@ -1922,6 +2402,8 @@
   {
     "name": "AJ Green",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 27,
     "jersey": "20",
@@ -1930,6 +2412,8 @@
   {
     "name": "Bogoljub Markovic",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 21,
     "jersey": "23",
@@ -1938,6 +2422,8 @@
   {
     "name": "Brayden Burries",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 21,
     "jersey": "0",
@@ -1946,6 +2432,8 @@
   {
     "name": "Caris LeVert",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 32,
     "jersey": "12",
@@ -1954,6 +2442,8 @@
   {
     "name": "Gary Trent Jr.",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 27,
     "jersey": "5",
@@ -1962,6 +2452,8 @@
   {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 25,
     "jersey": "24",
@@ -1970,6 +2462,8 @@
   {
     "name": "Jericho Sims",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 28,
     "jersey": "00",
@@ -1978,6 +2472,8 @@
   {
     "name": "Kasparas Jakucionis",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 20,
     "jersey": "25",
@@ -1986,6 +2482,8 @@
   {
     "name": "Kel'el Ware",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 22,
     "jersey": "9",
@@ -1994,6 +2492,8 @@
   {
     "name": "Kyle Kuzma",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 31,
     "jersey": "18",
@@ -2002,6 +2502,8 @@
   {
     "name": "Myles Turner",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "C",
     "age": 30,
     "jersey": "3",
@@ -2010,6 +2512,8 @@
   {
     "name": "Nate Ament",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 19,
     "jersey": "15",
@@ -2018,6 +2522,8 @@
   {
     "name": "Ousmane Dieng",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "F",
     "age": 23,
     "jersey": "21",
@@ -2026,6 +2532,8 @@
   {
     "name": "Ryan Rollins",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 24,
     "jersey": "13",
@@ -2034,6 +2542,8 @@
   {
     "name": "Tyler Herro",
     "team": "MIL",
+    "conference": "East",
+    "division": "CEN",
     "position": "G",
     "age": 26,
     "jersey": "11",
@@ -2042,6 +2552,8 @@
   {
     "name": "Anthony Edwards",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "5",
@@ -2050,6 +2562,8 @@
   {
     "name": "Ayo Dosunmu",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 26,
     "jersey": "13",
@@ -2058,6 +2572,8 @@
   {
     "name": "Bones Hyland",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 26,
     "jersey": "8",
@@ -2066,6 +2582,8 @@
   {
     "name": "Cody Williams",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 21,
     "jersey": "9",
@@ -2074,6 +2592,8 @@
   {
     "name": "Donte DiVincenzo",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 29,
     "jersey": "0",
@@ -2082,6 +2602,8 @@
   {
     "name": "Isaiah Evans",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 20,
     "jersey": "33",
@@ -2090,6 +2612,8 @@
   {
     "name": "Jaden McDaniels",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 26,
     "jersey": "3",
@@ -2098,6 +2622,8 @@
   {
     "name": "Jaylen Clark",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "7",
@@ -2106,6 +2632,8 @@
   {
     "name": "Joan Beringer",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 20,
     "jersey": "19",
@@ -2114,6 +2642,8 @@
   {
     "name": "Jonathan Kuminga",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 24,
     "jersey": "24",
@@ -2122,6 +2652,8 @@
   {
     "name": "LaMelo Ball",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "1",
@@ -2130,6 +2662,8 @@
   {
     "name": "Rudy Gobert",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 34,
     "jersey": "27",
@@ -2138,6 +2672,8 @@
   {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 26,
     "jersey": "4",
@@ -2146,6 +2682,8 @@
   {
     "name": "Trey Lyles",
     "team": "MIN",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 31,
     "jersey": "41",
@@ -2154,6 +2692,8 @@
   {
     "name": "AJ Johnson",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 21,
     "jersey": "14",
@@ -2162,6 +2702,8 @@
   {
     "name": "Bennedict Mathurin",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 24,
     "jersey": "24",
@@ -2170,6 +2712,8 @@
   {
     "name": "Bryce McGowens",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 24,
     "jersey": "11",
@@ -2178,6 +2722,8 @@
   {
     "name": "DeAndre Jordan",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 38,
     "jersey": "6",
@@ -2186,6 +2732,8 @@
   {
     "name": "Dejounte Murray",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 30,
     "jersey": "5",
@@ -2194,6 +2742,8 @@
   {
     "name": "Derik Queen",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 21,
     "jersey": "22",
@@ -2202,6 +2752,8 @@
   {
     "name": "Herbert Jones",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 28,
     "jersey": "2",
@@ -2210,6 +2762,8 @@
   {
     "name": "Jeremiah Fears",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 20,
     "jersey": "0",
@@ -2218,6 +2772,8 @@
   {
     "name": "Jordan Poole",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 27,
     "jersey": "3",
@@ -2226,6 +2782,8 @@
   {
     "name": "Karlo Matkovic",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "17",
@@ -2234,6 +2792,8 @@
   {
     "name": "Saddiq Bey",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 27,
     "jersey": "41",
@@ -2242,6 +2802,8 @@
   {
     "name": "Trendon Watford",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 26,
     "jersey": "9",
@@ -2250,6 +2812,8 @@
   {
     "name": "Trey Murphy III",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 26,
     "jersey": "25",
@@ -2258,6 +2822,8 @@
   {
     "name": "Yves Missi",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 22,
     "jersey": "21",
@@ -2266,6 +2832,8 @@
   {
     "name": "Zion Williamson",
     "team": "NO",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 26,
     "jersey": "1",
@@ -2274,6 +2842,8 @@
   {
     "name": "Andre Drummond",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 33,
     "jersey": "0",
@@ -2282,6 +2852,8 @@
   {
     "name": "Jalen Brunson",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 30,
     "jersey": "11",
@@ -2290,6 +2862,8 @@
   {
     "name": "James Wiseman",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 25,
     "jersey": "35",
@@ -2298,6 +2872,8 @@
   {
     "name": "Jordan Clarkson",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 34,
     "jersey": "00",
@@ -2306,6 +2882,8 @@
   {
     "name": "Jose Alvarado",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 28,
     "jersey": "5",
@@ -2314,6 +2892,8 @@
   {
     "name": "Josh Hart",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 31,
     "jersey": "3",
@@ -2322,6 +2902,8 @@
   {
     "name": "Karl-Anthony Towns",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 31,
     "jersey": "32",
@@ -2330,6 +2912,8 @@
   {
     "name": "Landry Shamet",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 29,
     "jersey": "44",
@@ -2338,6 +2922,8 @@
   {
     "name": "Mikal Bridges",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 30,
     "jersey": "25",
@@ -2346,6 +2932,8 @@
   {
     "name": "Miles McBride",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 26,
     "jersey": "2",
@@ -2354,6 +2942,8 @@
   {
     "name": "Mohamed Diawara",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 21,
     "jersey": "51",
@@ -2362,6 +2952,8 @@
   {
     "name": "OG Anunoby",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 29,
     "jersey": "8",
@@ -2370,6 +2962,8 @@
   {
     "name": "Pacome Dadiet",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 21,
     "jersey": "4",
@@ -2378,6 +2972,8 @@
   {
     "name": "Tyler Kolek",
     "team": "NY",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 25,
     "jersey": "13",
@@ -2386,6 +2982,8 @@
   {
     "name": "Aday Mara",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 21,
     "jersey": "15",
@@ -2394,6 +2992,8 @@
   {
     "name": "Ajay Mitchell",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 24,
     "jersey": "25",
@@ -2402,6 +3002,8 @@
   {
     "name": "Alex Caruso",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 32,
     "jersey": "9",
@@ -2410,6 +3012,8 @@
   {
     "name": "Bennett Stirtz",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 23,
     "jersey": "14",
@@ -2418,6 +3022,8 @@
   {
     "name": "Cason Wallace",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 23,
     "jersey": "22",
@@ -2426,6 +3032,8 @@
   {
     "name": "Chet Holmgren",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 24,
     "jersey": "7",
@@ -2434,6 +3042,8 @@
   {
     "name": "Isaiah Hartenstein",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 28,
     "jersey": "55",
@@ -2442,6 +3052,8 @@
   {
     "name": "Jalen Williams",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "8",
@@ -2450,6 +3062,8 @@
   {
     "name": "Jared McCain",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 22,
     "jersey": "3",
@@ -2458,6 +3072,8 @@
   {
     "name": "Jaylin Williams",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 24,
     "jersey": "6",
@@ -2466,6 +3082,8 @@
   {
     "name": "Kenrich Williams",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 31,
     "jersey": "34",
@@ -2474,6 +3092,8 @@
   {
     "name": "Nikola Topic",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 21,
     "jersey": "44",
@@ -2482,6 +3102,8 @@
   {
     "name": "Nique Clifford",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 24,
     "jersey": "18",
@@ -2490,6 +3112,8 @@
   {
     "name": "Shai Gilgeous-Alexander",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 28,
     "jersey": "2",
@@ -2498,6 +3122,8 @@
   {
     "name": "Thomas Sorber",
     "team": "OKC",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 20,
     "jersey": "12",
@@ -2506,6 +3132,8 @@
   {
     "name": "Anthony Black",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 22,
     "jersey": "0",
@@ -2514,6 +3142,8 @@
   {
     "name": "Desmond Bane",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 28,
     "jersey": "3",
@@ -2522,6 +3152,8 @@
   {
     "name": "Franz Wagner",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 25,
     "jersey": "22",
@@ -2530,6 +3162,8 @@
   {
     "name": "Goga Bitadze",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 27,
     "jersey": "35",
@@ -2538,6 +3172,8 @@
   {
     "name": "Jalen Suggs",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 25,
     "jersey": "4",
@@ -2546,6 +3182,8 @@
   {
     "name": "Jamal Cain",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 27,
     "jersey": "8",
@@ -2554,6 +3192,8 @@
   {
     "name": "Jase Richardson",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 21,
     "jersey": "11",
@@ -2562,6 +3202,8 @@
   {
     "name": "Jevon Carter",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 31,
     "jersey": "2",
@@ -2570,6 +3212,8 @@
   {
     "name": "Jonathan Isaac",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 29,
     "jersey": "1",
@@ -2578,6 +3222,8 @@
   {
     "name": "Nikola Vucevic",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 36,
     "jersey": "9",
@@ -2586,6 +3232,8 @@
   {
     "name": "Noah Penda",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 21,
     "jersey": "93",
@@ -2594,6 +3242,8 @@
   {
     "name": "Paolo Banchero",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 24,
     "jersey": "5",
@@ -2602,6 +3252,8 @@
   {
     "name": "Tristan da Silva",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 25,
     "jersey": "23",
@@ -2610,6 +3262,8 @@
   {
     "name": "Wendell Carter Jr.",
     "team": "ORL",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 27,
     "jersey": "34",
@@ -2618,6 +3272,8 @@
   {
     "name": "Adem Bona",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 23,
     "jersey": "30",
@@ -2626,6 +3282,8 @@
   {
     "name": "Anfernee Simons",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 27,
     "jersey": "5",
@@ -2634,6 +3292,8 @@
   {
     "name": "Ariel Hukporti",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 24,
     "jersey": "55",
@@ -2642,6 +3302,8 @@
   {
     "name": "Dean Wade",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 30,
     "jersey": "45",
@@ -2650,6 +3312,8 @@
   {
     "name": "Dominick Barlow",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 23,
     "jersey": "25",
@@ -2658,6 +3322,8 @@
   {
     "name": "Jabari Walker",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 24,
     "jersey": "33",
@@ -2666,6 +3332,8 @@
   {
     "name": "Jaylen Brown",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 30,
     "jersey": "7",
@@ -2674,6 +3342,8 @@
   {
     "name": "Joel Embiid",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 32,
     "jersey": "21",
@@ -2682,6 +3352,8 @@
   {
     "name": "Justin Edwards",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 22,
     "jersey": "11",
@@ -2690,6 +3362,8 @@
   {
     "name": "Kentavious Caldwell-Pope",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 33,
     "jersey": "1",
@@ -2698,6 +3372,8 @@
   {
     "name": "Labaron Philon Jr.",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 21,
     "jersey": "00",
@@ -2706,6 +3382,8 @@
   {
     "name": "LeBron James",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 41,
     "jersey": "23",
@@ -2714,6 +3392,8 @@
   {
     "name": "Tyrese Maxey",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 26,
     "jersey": "0",
@@ -2722,6 +3402,8 @@
   {
     "name": "VJ Edgecombe",
     "team": "PHI",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 21,
     "jersey": "77",
@@ -2730,6 +3412,8 @@
   {
     "name": "Collin Gillespie",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 27,
     "jersey": "12",
@@ -2738,6 +3422,8 @@
   {
     "name": "Devin Booker",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 30,
     "jersey": "15",
@@ -2746,6 +3432,8 @@
   {
     "name": "Dillon Brooks",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 30,
     "jersey": "3",
@@ -2754,6 +3442,8 @@
   {
     "name": "Jalen Green",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 24,
     "jersey": "4",
@@ -2762,6 +3452,8 @@
   {
     "name": "Jamaree Bouyea",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 27,
     "jersey": "17",
@@ -2770,6 +3462,8 @@
   {
     "name": "Jordan Goodwin",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 28,
     "jersey": "23",
@@ -2778,6 +3472,8 @@
   {
     "name": "Khaman Maluach",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 20,
     "jersey": "10",
@@ -2786,6 +3482,8 @@
   {
     "name": "Koa Peat",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 19,
     "jersey": "18",
@@ -2794,6 +3492,8 @@
   {
     "name": "Luke Kennard",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 30,
     "jersey": "8",
@@ -2802,6 +3502,8 @@
   {
     "name": "Mark Williams",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 24,
     "jersey": "25",
@@ -2810,6 +3512,8 @@
   {
     "name": "Miles Bridges",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 28,
     "jersey": "22",
@@ -2818,6 +3522,8 @@
   {
     "name": "Oso Ighodaro",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 24,
     "jersey": "11",
@@ -2826,6 +3532,8 @@
   {
     "name": "Rasheer Fleming",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 22,
     "jersey": "20",
@@ -2834,6 +3542,8 @@
   {
     "name": "Ryan Dunn",
     "team": "PHX",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 23,
     "jersey": "0",
@@ -2842,14 +3552,18 @@
   {
     "name": "Branden Carlson",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 27,
-    "jersey": 10,
+    "jersey": "10",
     "experience": 2
   },
   {
     "name": "Damian Lillard",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 36,
     "jersey": "0",
@@ -2858,6 +3572,8 @@
   {
     "name": "Deni Avdija",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 25,
     "jersey": "8",
@@ -2866,6 +3582,8 @@
   {
     "name": "Donovan Clingan",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 22,
     "jersey": "23",
@@ -2874,6 +3592,8 @@
   {
     "name": "Ja Morant",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 27,
     "jersey": "1",
@@ -2882,6 +3602,8 @@
   {
     "name": "Jeremy Sochan",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 23,
     "jersey": "20",
@@ -2890,6 +3612,8 @@
   {
     "name": "Jrue Holiday",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 36,
     "jersey": "5",
@@ -2898,6 +3622,8 @@
   {
     "name": "Micah Potter",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 28,
     "jersey": "11",
@@ -2906,6 +3632,8 @@
   {
     "name": "Robert Williams III",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 28,
     "jersey": "35",
@@ -2914,6 +3642,8 @@
   {
     "name": "Scoot Henderson",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 22,
     "jersey": "00",
@@ -2922,6 +3652,8 @@
   {
     "name": "Shaedon Sharpe",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 23,
     "jersey": "17",
@@ -2930,6 +3662,8 @@
   {
     "name": "Sidy Cissoko",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 22,
     "jersey": "91",
@@ -2938,6 +3672,8 @@
   {
     "name": "Toumani Camara",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 26,
     "jersey": "33",
@@ -2946,6 +3682,8 @@
   {
     "name": "Vit Krejci",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 26,
     "jersey": "27",
@@ -2954,6 +3692,8 @@
   {
     "name": "Yang Hansen",
     "team": "POR",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 21,
     "jersey": "16",
@@ -2962,6 +3702,8 @@
   {
     "name": "Carter Bryant",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 20,
     "jersey": "11",
@@ -2970,6 +3712,8 @@
   {
     "name": "De'Aaron Fox",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 28,
     "jersey": "4",
@@ -2978,6 +3722,8 @@
   {
     "name": "Devin Vassell",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 26,
     "jersey": "24",
@@ -2986,6 +3732,8 @@
   {
     "name": "Dylan Harper",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 20,
     "jersey": "2",
@@ -2994,6 +3742,8 @@
   {
     "name": "Harrison Barnes",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 34,
     "jersey": "40",
@@ -3002,6 +3752,8 @@
   {
     "name": "Jayden Quaintance",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 19,
     "jersey": "22",
@@ -3010,6 +3762,8 @@
   {
     "name": "Jordan McLaughlin",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 30,
     "jersey": "0",
@@ -3018,6 +3772,8 @@
   {
     "name": "Julian Champagnie",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 25,
     "jersey": "30",
@@ -3026,6 +3782,8 @@
   {
     "name": "Keldon Johnson",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 27,
     "jersey": "3",
@@ -3034,6 +3792,8 @@
   {
     "name": "Luke Kornet",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 31,
     "jersey": "7",
@@ -3042,6 +3802,8 @@
   {
     "name": "Stephon Castle",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "G",
     "age": 22,
     "jersey": "5",
@@ -3050,6 +3812,8 @@
   {
     "name": "Tarris Reed Jr.",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "C",
     "age": 23,
     "jersey": "10",
@@ -3058,6 +3822,8 @@
   {
     "name": "Tobias Harris",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 34,
     "jersey": "23",
@@ -3066,6 +3832,8 @@
   {
     "name": "Victor Wembanyama",
     "team": "SA",
+    "conference": "West",
+    "division": "SW",
     "position": "F",
     "age": 22,
     "jersey": "1",
@@ -3074,6 +3842,8 @@
   {
     "name": "Alex Karaban",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 23,
     "jersey": "33",
@@ -3082,6 +3852,8 @@
   {
     "name": "Ben Simmons",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 30,
     "jersey": "25",
@@ -3090,6 +3862,8 @@
   {
     "name": "Daeqwon Plowden",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 28,
     "jersey": "29",
@@ -3098,6 +3872,8 @@
   {
     "name": "Darius Acuff Jr.",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 19,
     "jersey": "5",
@@ -3106,6 +3882,8 @@
   {
     "name": "De'Andre Hunter",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 28,
     "jersey": "15",
@@ -3114,6 +3892,8 @@
   {
     "name": "Domantas Sabonis",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 30,
     "jersey": "11",
@@ -3122,6 +3902,8 @@
   {
     "name": "Dylan Cardwell",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 24,
     "jersey": "32",
@@ -3130,6 +3912,8 @@
   {
     "name": "Emanuel Sharp",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 22,
     "jersey": "34",
@@ -3138,6 +3922,8 @@
   {
     "name": "Keegan Murray",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 26,
     "jersey": "13",
@@ -3146,6 +3932,8 @@
   {
     "name": "Malik Monk",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 28,
     "jersey": "0",
@@ -3154,6 +3942,8 @@
   {
     "name": "Maxime Raynaud",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "C",
     "age": 23,
     "jersey": "42",
@@ -3162,6 +3952,8 @@
   {
     "name": "Precious Achiuwa",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "F",
     "age": 27,
     "jersey": "9",
@@ -3170,6 +3962,8 @@
   {
     "name": "Zach LaVine",
     "team": "SAC",
+    "conference": "West",
+    "division": "PAC",
     "position": "G",
     "age": 31,
     "jersey": "8",
@@ -3178,6 +3972,8 @@
   {
     "name": "Alijah Martin",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 24,
     "jersey": "55",
@@ -3186,6 +3982,8 @@
   {
     "name": "Allen Graves",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 20,
     "jersey": "22",
@@ -3194,6 +3992,8 @@
   {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 21,
     "jersey": "30",
@@ -3202,6 +4002,8 @@
   {
     "name": "Immanuel Quickley",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 27,
     "jersey": "5",
@@ -3210,6 +4012,8 @@
   {
     "name": "Ja'Kobe Walter",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 22,
     "jersey": "14",
@@ -3218,6 +4022,8 @@
   {
     "name": "Jaden Bradley",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 23,
     "jersey": "8",
@@ -3226,6 +4032,8 @@
   {
     "name": "Jakob Poeltl",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "C",
     "age": 31,
     "jersey": "19",
@@ -3234,6 +4042,8 @@
   {
     "name": "Jamal Shead",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "G",
     "age": 24,
     "jersey": "23",
@@ -3242,6 +4052,8 @@
   {
     "name": "Jamison Battle",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 25,
     "jersey": "77",
@@ -3250,6 +4062,8 @@
   {
     "name": "Kawhi Leonard",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 35,
     "jersey": "2",
@@ -3258,6 +4072,8 @@
   {
     "name": "Kyle Anderson",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 33,
     "jersey": "12",
@@ -3266,6 +4082,8 @@
   {
     "name": "RJ Barrett",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 26,
     "jersey": "9",
@@ -3274,6 +4092,8 @@
   {
     "name": "Scottie Barnes",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 25,
     "jersey": "4",
@@ -3282,6 +4102,8 @@
   {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
+    "conference": "East",
+    "division": "ATL",
     "position": "F",
     "age": 26,
     "jersey": "32",
@@ -3290,6 +4112,8 @@
   {
     "name": "Ace Bailey",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 20,
     "jersey": "19",
@@ -3298,6 +4122,8 @@
   {
     "name": "Blake Hinson",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 26,
     "jersey": "25",
@@ -3306,6 +4132,8 @@
   {
     "name": "Brice Sensabaugh",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 23,
     "jersey": "28",
@@ -3314,6 +4142,8 @@
   {
     "name": "Darryn Peterson",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 19,
     "jersey": "22",
@@ -3322,6 +4152,8 @@
   {
     "name": "Isaiah Collier",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 22,
     "jersey": "8",
@@ -3330,6 +4162,8 @@
   {
     "name": "Jaren Jackson Jr.",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 27,
     "jersey": "20",
@@ -3338,6 +4172,8 @@
   {
     "name": "Jaxson Hayes",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 26,
     "jersey": "11",
@@ -3346,6 +4182,8 @@
   {
     "name": "Josh Green",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 25,
     "jersey": "5",
@@ -3354,6 +4192,8 @@
   {
     "name": "Josh Okogie",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 28,
     "jersey": "21",
@@ -3362,6 +4202,8 @@
   {
     "name": "Jusuf Nurkic",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 32,
     "jersey": "30",
@@ -3370,6 +4212,8 @@
   {
     "name": "Keyonte George",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 22,
     "jersey": "3",
@@ -3378,6 +4222,8 @@
   {
     "name": "Kyle Filipowski",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 22,
     "jersey": "2",
@@ -3386,6 +4232,8 @@
   {
     "name": "Lauri Markkanen",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "F",
     "age": 29,
     "jersey": "23",
@@ -3394,6 +4242,8 @@
   {
     "name": "Mo Bamba",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 28,
     "jersey": "44",
@@ -3402,6 +4252,8 @@
   {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 29,
     "jersey": "10",
@@ -3410,6 +4262,8 @@
   {
     "name": "Tony Bradley",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "C",
     "age": 28,
     "jersey": "13",
@@ -3418,6 +4272,8 @@
   {
     "name": "Trey Alexander",
     "team": "UTAH",
+    "conference": "West",
+    "division": "NW",
     "position": "G",
     "age": 23,
     "jersey": "15",
@@ -3426,6 +4282,8 @@
   {
     "name": "AJ Dybantsa",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 19,
     "jersey": "4",
@@ -3434,6 +4292,8 @@
   {
     "name": "Alex Sarr",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 21,
     "jersey": "20",
@@ -3442,6 +4302,8 @@
   {
     "name": "Anthony Davis",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 33,
     "jersey": "23",
@@ -3450,6 +4312,8 @@
   {
     "name": "Anthony Gill",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 34,
     "jersey": "16",
@@ -3458,6 +4322,8 @@
   {
     "name": "Bilal Coulibaly",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 22,
     "jersey": "0",
@@ -3466,6 +4332,8 @@
   {
     "name": "Bub Carrington",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 21,
     "jersey": "7",
@@ -3474,6 +4342,8 @@
   {
     "name": "Deandre Ayton",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "C",
     "age": 28,
     "jersey": "8",
@@ -3482,6 +4352,8 @@
   {
     "name": "Justin Champagnie",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 25,
     "jersey": "9",
@@ -3490,6 +4362,8 @@
   {
     "name": "Khris Middleton",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 35,
     "jersey": "22",
@@ -3498,6 +4372,8 @@
   {
     "name": "Kyshawn George",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 22,
     "jersey": "18",
@@ -3506,6 +4382,8 @@
   {
     "name": "Trae Young",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 28,
     "jersey": "3",
@@ -3514,6 +4392,8 @@
   {
     "name": "Tre Johnson",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 20,
     "jersey": "12",
@@ -3522,6 +4402,8 @@
   {
     "name": "Tre Mann",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 25,
     "jersey": "1",
@@ -3530,6 +4412,8 @@
   {
     "name": "Tristan Vukcevic",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "F",
     "age": 23,
     "jersey": "00",
@@ -3538,6 +4422,8 @@
   {
     "name": "Will Riley",
     "team": "WSH",
+    "conference": "East",
+    "division": "SE",
     "position": "G",
     "age": 20,
     "jersey": "27",

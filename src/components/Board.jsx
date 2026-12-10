@@ -9,6 +9,7 @@ export default function Board() {
     Math.floor(Math.random() * players.length),
   );
 
+
   const collator = new Intl.Collator("en", {
     ignorePunctuation:true,
     usage:'search',
@@ -26,6 +27,7 @@ export default function Board() {
     return <Guess key={nanoid()} answer={answer} player={guess} collator={collator}/>;
   });
 
+  const [wins, setWins] = useState(0)
   const win = guessList.some((item) => collator.compare(item, players[answer].name)===0);
   console.log(win)
 
@@ -36,6 +38,9 @@ function playAgain(){
 
   function submitGuess(form) {
     const name = form.get("player-name");
+    if(collator.compare(name, players[answer].name)===0){
+      setWins(prevWins => prevWins + 1)
+    }
     setGuessList((prevGuessList) => {
       return [...prevGuessList, name];
     });
@@ -46,7 +51,7 @@ function playAgain(){
   return (
     <section className="game-board-container">
       <div className="game-board">
-        <span className='win-count'>Win Count: 0</span>
+        <span className='win-count'>Win Count: {wins}</span>
 
         <div className="labels">
           <h2 style={{ width: "250px" }}>PLAYER</h2>

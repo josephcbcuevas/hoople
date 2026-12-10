@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import Guess from "./Guess";
-import UserInput from "./UserInput";
 import Confetti from "react-confetti";
 import { nanoid } from "nanoid";
 import players from "../players";
@@ -47,6 +46,8 @@ function playAgain(){
   return (
     <section className="game-board-container">
       <div className="game-board">
+        <span className='win-count'>Win Count: 0</span>
+
         <div className="labels">
           <h2 style={{ width: "250px" }}>PLAYER</h2>
           <h2>CONF.</h2>

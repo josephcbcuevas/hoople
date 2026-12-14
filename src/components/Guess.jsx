@@ -113,7 +113,7 @@ const { width, height } = useWindowSize()
             <Confetti height={height} numberOfPieces={300}/>}
             </div>
         </section>
-        {players[answer] === guess && <h3 className='answer-reveal'>The answer is {guess.name}</h3>}
+        {players[answer] === guess && <h3 className='answer-reveal'>The answer was <br/><span className="answer">{guess.name}</span></h3>}
         </>
 
       )

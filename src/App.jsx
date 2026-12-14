@@ -5,7 +5,7 @@ import players from './players.json'
 export default function App() {
   return (
     <main>
-      <h1>Hoople</h1>
+      <h1>HOOPLE</h1>
       <p>
         Try to guess the mystery NBA player. After each guess, Hoople
         compares your player to the mystery player by team, conference, division,

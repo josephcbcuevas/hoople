@@ -9,12 +9,13 @@ export default function Board() {
     Math.floor(Math.random() * players.length),
   );
 
+  const isMobile = window.matchMedia("(max-width: 768px)").matches;
 
   const collator = new Intl.Collator("en", {
-    ignorePunctuation:true,
-    usage:'search',
-    sensitivity:"base"
-  })
+    ignorePunctuation: true,
+    usage: "search",
+    sensitivity: "base",
+  });
 
   console.log(players[answer].name);
   console.log(players[answer].team);
@@ -24,22 +25,31 @@ export default function Board() {
 
   const [guessList, setGuessList] = useState([]);
   const allGuesses = guessList.map((guess) => {
-    return <Guess key={nanoid()} answer={answer} player={guess} collator={collator}/>;
+    return (
+      <Guess
+        key={nanoid()}
+        answer={answer}
+        player={guess}
+        collator={collator}
+      />
+    );
   });
 
-  const [wins, setWins] = useState(0)
-  const win = guessList.some((item) => collator.compare(item, players[answer].name)===0);
-  console.log(win)
+  const [wins, setWins] = useState(0);
+  const win = guessList.some(
+    (item) => collator.compare(item, players[answer].name) === 0,
+  );
+  console.log(win);
 
-function playAgain(){
-  setAnswer(Math.floor(Math.random()*players.length))
-  setGuessList([])
-}
+  function playAgain() {
+    setAnswer(Math.floor(Math.random() * players.length));
+    setGuessList([]);
+  }
 
   function submitGuess(form) {
     const name = form.get("player-name");
-    if(collator.compare(name, players[answer].name)===0){
-      setWins(prevWins => prevWins + 1)
+    if (collator.compare(name, players[answer].name) === 0) {
+      setWins((prevWins) => prevWins + 1);
     }
     setGuessList((prevGuessList) => {
       return [...prevGuessList, name];
@@ -51,7 +61,7 @@ function playAgain(){
   return (
     <section className="game-board-container">
       <div className="game-board">
-        <div className="labels">          
+        <div className="labels">
           <h2 style={{ width: "250px" }}>PLAYER</h2>
           <h2>CONF.</h2>
           <h2>DIV.</h2>
@@ -63,21 +73,23 @@ function playAgain(){
         </div>
 
         {allGuesses}
-<div className="labels-mobile">
-          <h2>CONF.</h2>
-          <h2>DIV.</h2>
-          <h2>TEAM</h2>
-          <h2>POS.</h2>
-          <h2>JERSEY #</h2>
-          <h2>AGE</h2>
-          <h2>EXP.</h2>
-        </div>
+
+        {isMobile && (
+          <div className="labels-mobile">
+            <h2>CONF.</h2>
+            <h2>DIV.</h2>
+            <h2>TEAM</h2>
+            <h2>POS.</h2>
+            <h2>JERSEY #</h2>
+            <h2>AGE</h2>
+            <h2>EXP.</h2>
+          </div>
+        )}
         <form id="submission-field" action={!win ? submitGuess : playAgain}>
           {!win ? <input name="player-name" type="text"></input> : null}
           <button>{win ? "Play Again" : "Guess"}</button>
         </form>
-                <span className='win-count'>Win Count: {wins}</span>
-
+        <span className="win-count">Win Count: {wins}</span>
       </div>
     </section>
   );

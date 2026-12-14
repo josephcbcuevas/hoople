@@ -4,6 +4,10 @@ body {
   padding: 20px 200px;
 }
 
+h1{
+  font-family: "Black Ops One", system-ui;
+}
+
 main {
   text-align: center;
 }

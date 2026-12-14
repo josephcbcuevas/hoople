@@ -4,9 +4,9 @@ body {
   padding: 20px 200px;
 }
 
-h1{
+h1 {
   font-family: "Black Ops One", system-ui;
-  font-size:3rem;
+  font-size: 3rem;
 }
 
 main {
@@ -20,10 +20,11 @@ main {
 .game-board {
   background-color: #ddb692;
   padding: 20px;
+  box-shadow: 0 2px 5px #000;
 }
 
-.labels-mobile{
-  display:none;
+.labels-mobile {
+  display: none;
 }
 
 .labels {
@@ -42,8 +43,8 @@ main {
   font-weight: 700;
 }
 
-form{
-  margin:10px 0;
+form {
+  margin: 10px 0;
 }
 
 .guess {
@@ -51,7 +52,6 @@ form{
   flex-direction: row;
   justify-content: space-evenly;
   align-items: center;
-  background-color: #f3f0f0;
   height: 100px;
 }
 
@@ -60,13 +60,13 @@ form{
   padding: 0;
   display: flex;
   justify-content: space-evenly;
-  width:100%;
-  max-width:500px;
+  width: 100%;
+  max-width: 500px;
 }
-.answer{
+.answer {
   font-family: "Black Ops One", system-ui;
   font-weight: 400;
-  font-size:2rem;
+  font-size: 2rem;
 }
 
 .guess-player-name {
@@ -75,7 +75,7 @@ form{
 
 .guess-player-name-correct {
   text-decoration: underline;
-  color: #44ce82;
+  color: #2a734b;
 }
 
 .tile {
@@ -115,8 +115,17 @@ form{
   padding: 20px 20px;
   font-size: 1.5rem;
   font-family: "Fira Sans", sans-serif;
-  border: none;
+  border-radius: 10px;
   cursor: pointer;
+}
+
+#submission-field input[type='text']{
+  border:1px solid gray;
+}
+
+#submission-field button{
+    border: none;
+  box-shadow: 0 2px 5px #000;
 }
 
 .screen {
@@ -127,16 +136,22 @@ form{
   height: 100vh;
 }
 
-@media screen and (max-width:768px){
-  body{padding:20px;}
-  .game-board{width:90vw;}
-  .player-bio{max-width:450px;}
+@media screen and (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  .game-board {
+    width: 90vw;
+  }
+  .player-bio {
+    max-width: 450px;
+  }
 }
 
 @media screen and (max-width: 425px) {
   body {
     padding: 0 10px;
-    margin:0;
+    margin: 0;
   }
   .game-board {
     padding: 10px 0 0 0;
@@ -146,13 +161,18 @@ form{
     flex-direction: column-reverse;
   }
   .labels {
-    display:none;
+    display: none;
   }
 
-  .labels-mobile{
-    display:flex;flex-direction:row;justify-content:space-evenly;
+  .labels-mobile {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
   }
-.labels-mobile h2{font-size:.75rem;font-weight:400;}
+  .labels-mobile h2 {
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
 
   #submission-field {
     flex-direction: column;
@@ -165,12 +185,17 @@ form{
     margin-bottom: 10px;
   }
   .guess {
-    flex-direction: column;padding-bottom:40px;background-color: #ddb692;
+    flex-direction: column;
   }
-  .tile{
-    height:35px;width:35px;
+
+  .guess-player-name{
+    font-size:1rem;
   }
-  .tile p{
-    font-size:.75rem;
+  .tile {
+    height: 35px;
+    width: 35px;
+  }
+  .tile p {
+    font-size: 0.75rem;
   }
 }

@@ -15,7 +15,6 @@ main {
 .game-board {
   background-color: #ddb692;
   padding: 20px;
-  width: 50vw;
 }
 
 .labels {
@@ -29,9 +28,9 @@ main {
   text-align: center;
   font-size: 1rem;
 }
-.win-count{
-  font-size:1.75rem;
-  font-weight:700;
+.win-count {
+  font-size: 1.75rem;
+  font-weight: 700;
 }
 
 .guess {
@@ -43,13 +42,21 @@ main {
   height: 100px;
 }
 
-.guess-player-name{
-  width:250px;
+.player-bio {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  width:100%;
 }
 
-.guess-player-name-correct{
-  text-decoration:underline;
-  color:#44ce82;
+.guess-player-name {
+  width: 250px;
+}
+
+.guess-player-name-correct {
+  text-decoration: underline;
+  color: #44ce82;
 }
 
 .tile {
@@ -65,37 +72,85 @@ main {
 
 .correct {
   background-color: #44ce82;
-  font-weight:600;
+  font-weight: 600;
 }
 
 .partial {
   background-color: #ffc600;
 }
 
-#submission-field{
-  margin-top:20px;
-  display:flex;
-  gap:10px;
+#submission-field {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
   align-items: center;
-  justify-content:center;
+  justify-content: center;
 }
 
-.answer-reveal{
-  font-size:1.5rem;
+.answer-reveal {
+  font-size: 1.5rem;
 }
 
-#submission-field input, #submission-field button{
-padding:20px 20px;
-font-size:1.5rem;
-font-family:'Fira Sans', sans-serif;
-border:none;
-cursor:pointer;
+#submission-field input,
+#submission-field button {
+  padding: 20px 20px;
+  font-size: 1.5rem;
+  font-family: "Fira Sans", sans-serif;
+  border: none;
+  cursor: pointer;
 }
 
-.screen{
-  position:fixed;
-  top:0;
-  left:0;
-  right:0;
-  height:100vh;
+.screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+}
+
+@media screen and (max-width:768px){
+  body{padding:20px;}
+  .game-board{width:90vw;}
+}
+
+@media screen and (max-width: 425px) {
+  body {
+    padding: 0 10px;
+    margin:0;
+  }
+  .game-board {
+    padding: 10px 0 0 0;
+    margin: 0;
+    width: 100vw;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .labels {
+    display:none;
+  }
+
+  .labels-mobile{
+    display:flex;flex-direction:row;justify-content:space-evenly;
+  }
+.labels-mobile h2{font-size:.75rem;font-weight:400;}
+
+  #submission-field {
+    flex-direction: column;
+  }
+  #submission-field input[type="text"] {
+    max-width: 75%;
+  }
+  #submission-field button {
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  .guess {
+    flex-direction: column;padding-bottom:40px;background-color: #ddb692;
+  }
+  .tile{
+    height:35px;width:35px;
+  }
+  .tile p{
+    font-size:.75rem;
+  }
 }

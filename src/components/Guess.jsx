@@ -51,6 +51,7 @@ const { width, height } = useWindowSize()
         <>
         <section className="guess">
           <h2 className={`guess-player-name ${players[answer] === guess && 'guess-player-name-correct'}`} >{guess.name}</h2>
+          <div className="player-bio">
           <Tile
             player={players[answer]}
             guess={guess}
@@ -110,6 +111,7 @@ const { width, height } = useWindowSize()
           />
           {players[answer]==guess &&
             <Confetti height={height} numberOfPieces={300}/>}
+            </div>
         </section>
         {players[answer] === guess && <h3 className='answer-reveal'>The answer is {guess.name}</h3>}
         </>

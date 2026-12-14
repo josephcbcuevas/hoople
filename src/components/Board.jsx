@@ -51,9 +51,7 @@ function playAgain(){
   return (
     <section className="game-board-container">
       <div className="game-board">
-        <span className='win-count'>Win Count: {wins}</span>
-
-        <div className="labels">
+        <div className="labels">          
           <h2 style={{ width: "250px" }}>PLAYER</h2>
           <h2>CONF.</h2>
           <h2>DIV.</h2>
@@ -65,11 +63,21 @@ function playAgain(){
         </div>
 
         {allGuesses}
-
+<div className="labels-mobile">
+          <h2>CONF.</h2>
+          <h2>DIV.</h2>
+          <h2>TEAM</h2>
+          <h2>POS.</h2>
+          <h2>JERSEY #</h2>
+          <h2>AGE</h2>
+          <h2>EXP.</h2>
+        </div>
         <form id="submission-field" action={!win ? submitGuess : playAgain}>
           {!win ? <input name="player-name" type="text"></input> : null}
           <button>{win ? "Play Again" : "Guess"}</button>
         </form>
+                <span className='win-count'>Win Count: {wins}</span>
+
       </div>
     </section>
   );

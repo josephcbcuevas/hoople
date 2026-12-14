@@ -43,7 +43,7 @@ export default function Tile(props) {
     <div
       className={`tile ${props.isPartial && " partial"} ${props.isCorrect && "correct"}`}
     >
-      {props.value} {isArrow()}
+      <p>{props.value} {isArrow()}</p>
     </div>
   );
 }

@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import Tile from "./Tile";
 import Teams from "../assets/teams.json";
 import players from "../players.json";
@@ -24,7 +23,7 @@ export type Player = {
 };
 
 export default function Guess({ player, answer, collator }: GuessProps):JSX.Element | undefined {
-  const { width, height }: { width: number; height: number } = useWindowSize();
+  const { height }: { height: number } = useWindowSize();
 
   for (let i = 0; i < players.length; i++) {
     if (collator.compare(players[i].name, player) === 0) {

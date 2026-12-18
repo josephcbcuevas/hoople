@@ -1,13 +1,16 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Guess from "./Guess";
 import { nanoid } from "nanoid";
 import players from "../players.json";
 import type { JSX } from "react";
 
 export default function Board(): JSX.Element {
-  const [answer, setAnswer] = useState<number>(
-    Math.floor(Math.random() * players.length),
-  );
+
+function getRandomNumber(){
+  return Math.floor(Math.random()*players.length)
+}
+
+  const [answer, setAnswer] = useState<number>(getRandomNumber)
 
   const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
 
@@ -41,7 +44,7 @@ export default function Board(): JSX.Element {
   );
 
   function playAgain(): void {
-    setAnswer(Math.floor(Math.random() * players.length));
+    setAnswer(getRandomNumber);
     setGuessList([]);
   }
 

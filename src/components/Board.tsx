@@ -2,18 +2,19 @@ import { useState } from "react";
 import Guess from "./Guess";
 import players from "../players.json";
 import type { JSX } from "react";
-
+import Confetti from 'react-confetti'
 const collator = new Intl.Collator("en", {
   ignorePunctuation: true,
   usage: "search",
   sensitivity: "base",
 });
-
 function getRandomNumber() {
   return Math.floor(Math.random() * players.length);
 }
 
 export default function Board(): JSX.Element {
+  const [isGiveUp, setIsGiveUp] = useState<boolean>(false)
+
   const [answer, setAnswer] = useState<number>(getRandomNumber);
 
   const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
@@ -37,6 +38,7 @@ export default function Board(): JSX.Element {
   );
 
   function playAgain(): void {
+    setIsGiveUp(false)
     setAnswer(getRandomNumber());
     setGuessList([]);
   }
@@ -49,6 +51,13 @@ export default function Board(): JSX.Element {
     setGuessList((prevGuessList: string[]): string[] => {
       return [...prevGuessList, name];
     });
+  }
+
+  function giveUp():void{
+    setIsGiveUp(true)
+    setGuessList((prevGuessList:string[]): string[] => {
+      return [...prevGuessList, players[answer].name]
+    })
   }
 
   console.log(allGuesses);
@@ -83,6 +92,8 @@ export default function Board(): JSX.Element {
         <form id="submission-field" action={!win ? submitGuess : playAgain}>
           {!win ? <input name="player-name" type="text"></input> : null}
           <button>{win ? "Play Again" : "Guess"}</button>
+          {win && <Confetti/>}
+          {!isGiveUp && <button type="button" id="give-up" onClick={giveUp}>I give up</button>}
         </form>
         <span className="win-count">Win Count: {wins}</span>
       </div>

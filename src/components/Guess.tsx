@@ -1,7 +1,6 @@
 import Tile from "./Tile";
 import Teams from "../assets/teams.json";
 import players from "../players.json";
-import Confetti from "react-confetti";
 import { useWindowSize } from "react-use";
 import type { JSX } from "react";
 
@@ -145,9 +144,7 @@ export default function Guess({
                   ) && guess.experience != players[answer].experience
                 }
               />
-              {players[answer] == guess && (
-                <Confetti height={height} numberOfPieces={300} />
-              )}
+              
             </div>
           </section>
           {players[answer] === guess && (

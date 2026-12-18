@@ -1,4 +1,15 @@
-export default function Tile(props) {
+import type { Player } from "./Guess.tsx";
+import type {JSX} from 'react'
+
+type TileProps = {
+  player: Player;
+  guess: Player;
+  value: string | number;
+  isCorrect: boolean;
+  isPartial?: boolean;
+};
+
+export default function Tile(props:TileProps):JSX.Element {
   function isArrow() {
     if (
       props.value === props.guess.age &&
@@ -43,7 +54,9 @@ export default function Tile(props) {
     <div
       className={`tile ${props.isPartial && " partial"} ${props.isCorrect && "correct"}`}
     >
-      <p>{props.value} {isArrow()}</p>
+      <p>
+        {props.value} {isArrow()}
+      </p>
     </div>
   );
 }

@@ -1,15 +1,15 @@
 import { useState, useEffect } from "react";
-import Guess from "./Guess";
-import Confetti from "react-confetti";
+import Guess from "./Guess.tsx";
 import { nanoid } from "nanoid";
-import players from "../players";
+import players from "../players.json";
+import type { JSX } from "react";
 
-export default function Board() {
-  const [answer, setAnswer] = useState(
+export default function Board(): JSX.Element {
+  const [answer, setAnswer] = useState<number>(
     Math.floor(Math.random() * players.length),
   );
 
-  const isMobile = window.matchMedia("(max-width: 768px)").matches;
+  const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
 
   const collator = new Intl.Collator("en", {
     ignorePunctuation: true,
@@ -23,8 +23,8 @@ export default function Board() {
   console.log(players[answer].jersey);
   console.log(players[answer].experience);
 
-  const [guessList, setGuessList] = useState([]);
-  const allGuesses = guessList.map((guess) => {
+  const [guessList, setGuessList] = useState<string[]>([]);
+  const allGuesses: JSX.Element[] = guessList.map((guess) => {
     return (
       <Guess
         key={nanoid()}
@@ -36,22 +36,21 @@ export default function Board() {
   });
 
   const [wins, setWins] = useState(0);
-  const win = guessList.some(
-    (item) => collator.compare(item, players[answer].name) === 0,
+  const win: boolean = guessList.some(
+    (item: string) => collator.compare(item, players[answer].name) === 0,
   );
-  console.log(win);
 
-  function playAgain() {
+  function playAgain(): void {
     setAnswer(Math.floor(Math.random() * players.length));
     setGuessList([]);
   }
 
-  function submitGuess(form) {
-    const name = form.get("player-name");
+  function submitGuess(form:FormData): void {
+    const name:string = String(form.get("player-name"));
     if (collator.compare(name, players[answer].name) === 0) {
-      setWins((prevWins) => prevWins + 1);
+      setWins((prevWins:number):number => prevWins + 1);
     }
-    setGuessList((prevGuessList) => {
+    setGuessList((prevGuessList:string[]):string[] => {
       return [...prevGuessList, name];
     });
   }

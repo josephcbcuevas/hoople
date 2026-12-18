@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import Board from "./components/Board";
 import players from './players.json'
+import type {JSX} from 'react'
 
-export default function App() {
+export default function App():JSX.Element {
   return (
     <main>
       <h1>HOOPLE</h1>

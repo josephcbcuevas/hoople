@@ -1,24 +1,23 @@
 import { useState } from "react";
 import Guess from "./Guess";
-import { nanoid } from "nanoid";
 import players from "../players.json";
 import type { JSX } from "react";
 
-export default function Board(): JSX.Element {
+const collator = new Intl.Collator("en", {
+    ignorePunctuation: true,
+    usage: "search",
+    sensitivity: "base",
+  });
 
 function getRandomNumber(){
   return Math.floor(Math.random()*players.length)
 }
 
+export default function Board(): JSX.Element {
+
   const [answer, setAnswer] = useState<number>(getRandomNumber)
 
   const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
-
-  const collator = new Intl.Collator("en", {
-    ignorePunctuation: true,
-    usage: "search",
-    sensitivity: "base",
-  });
 
   console.log(players[answer].name);
   console.log(players[answer].team);
@@ -27,10 +26,10 @@ function getRandomNumber(){
   console.log(players[answer].experience);
 
   const [guessList, setGuessList] = useState<string[]>([]);
-  const allGuesses: JSX.Element[] = guessList.map((guess) => {
+  const allGuesses: JSX.Element[] = guessList.map((guess, index) => {
     return (
       <Guess
-        key={nanoid()}
+        key={index}
         answer={answer}
         player={guess}
         collator={collator}
@@ -44,7 +43,7 @@ function getRandomNumber(){
   );
 
   function playAgain(): void {
-    setAnswer(getRandomNumber);
+    setAnswer(getRandomNumber());
     setGuessList([]);
   }
 

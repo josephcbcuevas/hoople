@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Tile from "./Tile.tsx";
+import Tile from "./Tile";
 import Teams from "../assets/teams.json";
 import players from "../players.json";
 import Confetti from "react-confetti";

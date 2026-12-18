@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Guess from "./Guess.tsx";
+import Guess from "./Guess";
 import { nanoid } from "nanoid";
 import players from "../players.json";
 import type { JSX } from "react";

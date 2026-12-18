@@ -1,4 +1,4 @@
-import type { Player } from "./Guess.tsx";
+import type { Player } from "./Guess";
 import type {JSX} from 'react'
 
 type TileProps = {

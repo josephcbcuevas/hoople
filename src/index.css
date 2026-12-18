@@ -119,12 +119,12 @@ form {
   cursor: pointer;
 }
 
-#submission-field input[type='text']{
-  border:1px solid gray;
+#submission-field input[type="text"] {
+  border: 1px solid gray;
 }
 
-#submission-field button{
-    border: none;
+#submission-field button {
+  border: none;
   box-shadow: 0 2px 5px #000;
 }
 
@@ -188,8 +188,8 @@ form {
     flex-direction: column;
   }
 
-  .guess-player-name{
-    font-size:1rem;
+  .guess-player-name {
+    font-size: 1rem;
   }
   .tile {
     height: 35px;

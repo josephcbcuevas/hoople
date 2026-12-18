@@ -4,18 +4,17 @@ import players from "../players.json";
 import type { JSX } from "react";
 
 const collator = new Intl.Collator("en", {
-    ignorePunctuation: true,
-    usage: "search",
-    sensitivity: "base",
-  });
+  ignorePunctuation: true,
+  usage: "search",
+  sensitivity: "base",
+});
 
-function getRandomNumber(){
-  return Math.floor(Math.random()*players.length)
+function getRandomNumber() {
+  return Math.floor(Math.random() * players.length);
 }
 
 export default function Board(): JSX.Element {
-
-  const [answer, setAnswer] = useState<number>(getRandomNumber)
+  const [answer, setAnswer] = useState<number>(getRandomNumber);
 
   const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
 
@@ -28,12 +27,7 @@ export default function Board(): JSX.Element {
   const [guessList, setGuessList] = useState<string[]>([]);
   const allGuesses: JSX.Element[] = guessList.map((guess, index) => {
     return (
-      <Guess
-        key={index}
-        answer={answer}
-        player={guess}
-        collator={collator}
-      />
+      <Guess key={index} answer={answer} player={guess} collator={collator} />
     );
   });
 
@@ -47,12 +41,12 @@ export default function Board(): JSX.Element {
     setGuessList([]);
   }
 
-  function submitGuess(form:FormData): void {
-    const name:string = String(form.get("player-name"));
+  function submitGuess(form: FormData): void {
+    const name: string = String(form.get("player-name"));
     if (collator.compare(name, players[answer].name) === 0) {
-      setWins((prevWins:number):number => prevWins + 1);
+      setWins((prevWins: number): number => prevWins + 1);
     }
-    setGuessList((prevGuessList:string[]):string[] => {
+    setGuessList((prevGuessList: string[]): string[] => {
       return [...prevGuessList, name];
     });
   }

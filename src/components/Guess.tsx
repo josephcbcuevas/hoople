@@ -3,7 +3,7 @@ import Teams from "../assets/teams.json";
 import players from "../players.json";
 import Confetti from "react-confetti";
 import { useWindowSize } from "react-use";
-import type {JSX} from 'react'
+import type { JSX } from "react";
 
 type GuessProps = {
   player: string;
@@ -22,14 +22,18 @@ export type Player = {
   experience: number;
 };
 
-export default function Guess({ player, answer, collator }: GuessProps):JSX.Element | undefined {
+export default function Guess({
+  player,
+  answer,
+  collator,
+}: GuessProps): JSX.Element | undefined {
   const { height }: { height: number } = useWindowSize();
 
   for (let i = 0; i < players.length; i++) {
     if (collator.compare(players[i].name, player) === 0) {
       const guess: Player = players[i];
 
-      function isSameConference():boolean {
+      function isSameConference(): boolean {
         return (
           (Teams.eastern.includes(guess.team) &&
             Teams.eastern.includes(players[answer].team) &&
@@ -40,14 +44,14 @@ export default function Guess({ player, answer, collator }: GuessProps):JSX.Elem
         );
       }
 
-      function isSameDivision():boolean {
+      function isSameDivision(): boolean {
         return (
           players[answer].division === guess.division &&
           players[answer].team != guess.team
         );
       }
 
-      function isPosition():boolean | undefined {
+      function isPosition(): boolean | undefined {
         if (players[answer].position.includes("G")) {
           return (
             guess.position.includes("G") &&
@@ -61,7 +65,11 @@ export default function Guess({ player, answer, collator }: GuessProps):JSX.Elem
         }
       }
 
-      function isWithinRange(guess:number, answer:number, range:number):boolean {
+      function isWithinRange(
+        guess: number,
+        answer: number,
+        range: number,
+      ): boolean {
         return Math.abs(guess - answer) <= range;
       }
 
@@ -107,8 +115,11 @@ export default function Guess({ player, answer, collator }: GuessProps):JSX.Elem
                 value={guess.jersey}
                 isCorrect={guess.jersey == players[answer].jersey}
                 isPartial={
-                  isWithinRange(Number(guess.jersey), Number(players[answer].jersey), 5) &&
-                  guess.jersey != players[answer].jersey
+                  isWithinRange(
+                    Number(guess.jersey),
+                    Number(players[answer].jersey),
+                    5,
+                  ) && guess.jersey != players[answer].jersey
                 }
               />
               <Tile

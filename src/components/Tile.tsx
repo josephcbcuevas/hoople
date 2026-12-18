@@ -1,5 +1,5 @@
 import type { Player } from "./Guess";
-import type {JSX} from 'react'
+import type { JSX } from "react";
 
 type TileProps = {
   player: Player;
@@ -9,7 +9,7 @@ type TileProps = {
   isPartial?: boolean;
 };
 
-export default function Tile(props:TileProps):JSX.Element {
+export default function Tile(props: TileProps): JSX.Element {
   function isArrow() {
     if (
       props.value === props.guess.age &&

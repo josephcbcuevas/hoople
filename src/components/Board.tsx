@@ -93,7 +93,7 @@ export default function Board(): JSX.Element {
           {!win ? <input name="player-name" type="text"></input> : null}
           <button>{win ? "Play Again" : "Guess"}</button>
           {win && <Confetti/>}
-          {!isGiveUp && <button type="button" id="give-up" onClick={giveUp}>I give up</button>}
+          {!isGiveUp && !win && <button type="button" id="give-up" onClick={giveUp}>I give up</button>}
         </form>
         <span className="win-count">Win Count: {wins}</span>
       </div>

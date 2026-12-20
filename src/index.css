@@ -55,6 +55,14 @@ form {
   height: 100px;
 }
 
+.button-container{
+  display:flex;gap:10px;
+}
+
+button#give-up{
+  background-color:#969696;
+}
+
 .player-bio {
   margin: 0;
   padding: 0;
@@ -148,7 +156,7 @@ form {
   }
 }
 
-@media screen and (max-width: 425px) {
+@media screen and (max-width: 600px) {
   body {
     padding: 0 10px;
     margin: 0;
@@ -197,5 +205,11 @@ form {
   }
   .tile p {
     font-size: 0.75rem;
+  }
+  .button-container{
+    width:75%;
+  }
+  .button-container>button{
+    width:100%;
   }
 }

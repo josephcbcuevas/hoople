@@ -2,7 +2,7 @@
 
 A Wordle-style guessing game for NBA fans. Guess a player, see how they compare to the mystery player, and use the clues to narrow it down.
 
-**[Play Hoople](jcboople.netlify.app)**
+**[Play Hoople](http://jcboople.netlify.app)**
 
 <!-- Add a screenshot or GIF of a game in progress, then uncomment:
 ![Hoople game in progress](docs/screenshot.png)

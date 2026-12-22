@@ -4,6 +4,12 @@ body {
   padding: 20px 200px;
 }
 
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
 h1 {
   font-family: "Black Ops One", system-ui;
   font-size: 3rem;
@@ -16,12 +22,29 @@ h1 {
 
 main {
   text-align: center;
-  height:100vh;
+  height: 100vh;
+  flex:1;
 }
 
-.intro{
-  font-size:1.5rem;
+.intro {
+  font-size: 1.5rem;
   line-height: 32px;
+}
+
+footer{
+  display:flex;
+  flex-direction:column;
+  justify-content: center;
+  align-items: center;
+  padding:10px;
+  margin-top:20px;
+}
+
+footer p{
+  text-align:center;
+  font-size:10px;
+  padding:2px;
+  margin:2px;
 }
 
 a,
@@ -163,11 +186,6 @@ button#give-up {
   height: 100vh;
 }
 
-.footer{
-  position:fixed;
-  bottom:0;
-}
-
 @media screen and (max-width: 768px) {
   body {
     padding: 20px;
@@ -185,10 +203,14 @@ button#give-up {
     padding: 0 10px;
     margin: 0;
   }
+  .intro{
+    font-size:1rem;
+    line-height:24px;
+  }
   .game-board {
     padding: 10px 0 0 0;
     margin: 0;
-    width: 100vw;
+    width: 90vw;
     display: flex;
     flex-direction: column-reverse;
   }
@@ -231,9 +253,11 @@ button#give-up {
     font-size: 0.75rem;
   }
   .button-container {
-    width: 75%;
+    width: 90%;
+    display:flex;
+    justify-content:center;
   }
   .button-container > button {
-    width: 100%;
+    width: 90%;
   }
 }

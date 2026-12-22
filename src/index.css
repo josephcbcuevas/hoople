@@ -16,6 +16,12 @@ h1 {
 
 main {
   text-align: center;
+  height:100vh;
+}
+
+.intro{
+  font-size:1.5rem;
+  line-height: 32px;
 }
 
 a,
@@ -155,6 +161,11 @@ button#give-up {
   left: 0;
   right: 0;
   height: 100vh;
+}
+
+.footer{
+  position:fixed;
+  bottom:0;
 }
 
 @media screen and (max-width: 768px) {

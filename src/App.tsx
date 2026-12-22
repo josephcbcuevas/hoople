@@ -11,7 +11,7 @@ export default function App(): JSX.Element {
   }
   return (
     <main>
-      <div style={headerStyle}><img src="../src/assets/hoople-icon.svg" className="icon"/><h1>HOOPLE</h1></div>
+      <div style={headerStyle}><img src="src\assets\hoople-icon.svg" className="icon"/><h1>HOOPLE</h1></div>
       <p>
         Try to guess the mystery NBA player. After each guess, Hoople compares
         your player to the mystery player by team, conference, division,

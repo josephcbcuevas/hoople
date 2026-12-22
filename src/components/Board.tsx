@@ -19,12 +19,6 @@ export default function Board(): JSX.Element {
 
   const isMobile: boolean = window.matchMedia("(max-width: 768px)").matches;
 
-  console.log(players[answer].name);
-  console.log(players[answer].team);
-  console.log(players[answer].position);
-  console.log(players[answer].jersey);
-  console.log(players[answer].experience);
-
   const [guessList, setGuessList] = useState<string[]>([]);
   const allGuesses: JSX.Element[] = guessList.map((guess, index) => {
     return (

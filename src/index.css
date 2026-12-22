@@ -9,18 +9,19 @@ h1 {
   font-size: 3rem;
 }
 
-.icon{
-  width:50px;
-  height:50px;
+.icon {
+  width: 50px;
+  height: 50px;
 }
 
 main {
   text-align: center;
 }
 
-a, button{
-    color:#000;
-  }
+a,
+button {
+  color: #000;
+}
 
 .game-board-container {
   display: flex;
@@ -65,12 +66,13 @@ form {
   height: 100px;
 }
 
-.button-container{
-  display:flex;gap:10px;
+.button-container {
+  display: flex;
+  gap: 10px;
 }
 
-button#give-up{
-  background-color:#969696;
+button#give-up {
+  background-color: #969696;
 }
 
 .player-bio {
@@ -139,6 +141,7 @@ button#give-up{
 
 #submission-field input[type="text"] {
   border: 1px solid gray;
+  cursor: url("./assets/text-cursor.svg"), text;
 }
 
 #submission-field button {
@@ -216,10 +219,10 @@ button#give-up{
   .tile p {
     font-size: 0.75rem;
   }
-  .button-container{
-    width:75%;
+  .button-container {
+    width: 75%;
   }
-  .button-container>button{
-    width:100%;
+  .button-container > button {
+    width: 100%;
   }
 }
